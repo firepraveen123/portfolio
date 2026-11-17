@@ -139,8 +139,11 @@ export default function MarketingSitesSection() {
               return (
                 <button
                   key={site.num}
+                  role="tab"
+                  aria-selected={isOn}
+                  tabIndex={0}
                   onClick={() => setActiveTab(index)}
-                  className={`site-tab ${isOn ? 'on' : ''} cursor-pointer`}
+                  className={`site-tab ${isOn ? 'on' : ''} cursor-pointer focus-visible:ring-2 focus-visible:ring-verm focus-visible:outline-none`}
                 >
                   <span className="mono">{site.num}</span>
                   <span className="fd text-2xl">{site.name}</span>

@@ -60,8 +60,18 @@ export default function FaqSection() {
               return (
                 <div
                   key={faq.num}
+                  role="button"
+                  tabIndex={0}
+                  aria-expanded={isOpen}
+                  aria-label={`${faq.question}`}
                   onClick={() => toggleFaq(index)}
-                  className={`fi border-b border-line py-6 cursor-pointer rv in ${
+                  onKeyDown={(e) => {
+                    if (e.key === 'Enter' || e.key === ' ') {
+                      e.preventDefault();
+                      toggleFaq(index);
+                    }
+                  }}
+                  className={`fi border-b border-line py-6 cursor-pointer rv in focus-visible:ring-2 focus-visible:ring-verm focus-visible:outline-none rounded-lg ${
                     isOpen ? 'on' : ''
                   }`}
                 >

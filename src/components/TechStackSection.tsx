@@ -685,8 +685,11 @@ export default function TechStackSection() {
                 return (
                   <button
                     key={tab.id}
+                    role="tab"
+                    aria-selected={isOn}
+                    tabIndex={0}
                     onClick={() => setSelectedTab(tab.id)}
-                    className={`flex-1 flex items-center justify-between sm:justify-center gap-2.5 px-4 py-3 rounded-lg text-xs mono uppercase tracking-wider transition-all duration-200 cursor-pointer ${
+                    className={`flex-1 flex items-center justify-between sm:justify-center gap-2.5 px-4 py-3 rounded-lg text-xs mono uppercase tracking-wider transition-all duration-200 cursor-pointer focus-visible:ring-2 focus-visible:ring-verm focus-visible:outline-none ${
                       isOn
                         ? 'bg-white/15 text-[#f4efe6] font-semibold border border-white/25 shadow-md shadow-black/30'
                         : 'text-[#f4efe6]/55 hover:text-[#f4efe6]/90 hover:bg-white/[0.06] border border-transparent'

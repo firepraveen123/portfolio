@@ -14,6 +14,22 @@
   --verm: 228 71 43;
   --teal: 15 92 87;
   --ok: 46 158 91;
+
+  /* UI/UX Pro Max Design System Tokens */
+  --color-primary: #4F46E5;
+  --color-on-primary: #FFFFFF;
+  --color-secondary: #6366F1;
+  --color-accent: #E4472B;
+  --color-background: #F4EFE6;
+  --color-foreground: #14130F;
+  --color-card: #FBF8F2;
+  --color-muted: #5A564D;
+  --color-border: #D6CEBE;
+  --color-ring: #E4472B;
+}
+
+html {
+  scroll-behavior: smooth;
 }
 
 html.dark {
@@ -26,6 +42,14 @@ html.dark {
   --verm: 255 100 69;
   --teal: 63 184 175;
   --ok: 70 200 120;
+
+  /* UI/UX Pro Max Dark Mode Tokens */
+  --color-background: #0F0E0B;
+  --color-foreground: #F4EFE6;
+  --color-card: #1A1814;
+  --color-muted: #A8A296;
+  --color-border: #2E2B24;
+  --color-ring: #FF6445;
 }
 
 .band-dark {
@@ -573,14 +597,40 @@ body {
   transition: transform 0.2s;
 }
 
+/* UI/UX Pro Max: Global Interactive Standards */
+button, [role="button"], a, input[type="submit"], input[type="button"], select {
+  cursor: pointer;
+}
+
+:focus-visible {
+  outline: 2px solid rgb(var(--verm));
+  outline-offset: 3px;
+}
+
 @media (prefers-reduced-motion: reduce) {
-  * {
-    animation: none !important;
-    transition: none !important;
+  html {
+    scroll-behavior: auto !important;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
   }
   .rv {
-    opacity: 1;
-    transform: none;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+  .marq {
+    animation: none !important;
+  }
+  .floaty {
+    animation: none !important;
+  }
+  .caret {
+    animation: none !important;
+    opacity: 1 !important;
   }
 }
 

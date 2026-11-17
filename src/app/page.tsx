@@ -30,7 +30,7 @@ export default function Home() {
     <>
       <ScrollProgress />
       <Header />
-      <main>
+      <main id="main-content" tabIndex={-1} className="outline-none">
         <HeroSection />
         <ImpactSection />
         <SelectedWorksSection />

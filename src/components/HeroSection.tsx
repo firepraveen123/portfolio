@@ -249,10 +249,12 @@ export default function HeroSection() {
                 {/* Interactive Console Telemetry Deck (Cleanly Positioned Beneath the Photo) */}
                 <div className="p-4 sm:p-5 border-t border-line/80 space-y-3 bg-paper/60 dark:bg-black/20">
                   {/* 3 Interactive Mode Tabs */}
-                  <div className="grid grid-cols-3 gap-1.5 bg-sand/60 dark:bg-paper/40 p-1 rounded-xl border border-line/70">
+                  <div className="grid grid-cols-3 gap-1.5 bg-sand/60 dark:bg-paper/40 p-1 rounded-xl border border-line/70" role="tablist" aria-label="Workstation View Modes">
                     <button
+                      role="tab"
+                      aria-selected={hudTab === 'status'}
                       onClick={() => setHudTab('status')}
-                      className={`py-1.5 px-2 rounded-lg text-center transition-all cursor-pointer mono text-[10px] font-bold ${
+                      className={`py-1.5 px-2 rounded-lg text-center transition-all cursor-pointer mono text-[10px] font-bold focus-visible:ring-2 focus-visible:ring-verm focus-visible:outline-none ${
                         hudTab === 'status'
                           ? 'bg-paper dark:bg-cream text-ink shadow-sm border border-line/60'
                           : 'text-graphite hover:text-ink'
@@ -261,8 +263,10 @@ export default function HeroSection() {
                       ROLE
                     </button>
                     <button
+                      role="tab"
+                      aria-selected={hudTab === 'perf'}
                       onClick={() => setHudTab('perf')}
-                      className={`py-1.5 px-2 rounded-lg text-center transition-all cursor-pointer mono text-[10px] font-bold ${
+                      className={`py-1.5 px-2 rounded-lg text-center transition-all cursor-pointer mono text-[10px] font-bold focus-visible:ring-2 focus-visible:ring-verm focus-visible:outline-none ${
                         hudTab === 'perf'
                           ? 'bg-paper dark:bg-cream text-ink shadow-sm border border-line/60'
                           : 'text-graphite hover:text-ink'
@@ -271,8 +275,10 @@ export default function HeroSection() {
                       ENGINE
                     </button>
                     <button
+                      role="tab"
+                      aria-selected={hudTab === 'aws'}
                       onClick={() => setHudTab('aws')}
-                      className={`py-1.5 px-2 rounded-lg text-center transition-all cursor-pointer mono text-[10px] font-bold ${
+                      className={`py-1.5 px-2 rounded-lg text-center transition-all cursor-pointer mono text-[10px] font-bold focus-visible:ring-2 focus-visible:ring-verm focus-visible:outline-none ${
                         hudTab === 'aws'
                           ? 'bg-paper dark:bg-cream text-ink shadow-sm border border-line/60'
                           : 'text-graphite hover:text-ink'
