@@ -419,8 +419,8 @@ export default function TechStackSection() {
       {/* Unique Tactile Architecture Rails */}
       <div className="relative my-14 sm:my-20 mb-24 sm:mb-32 overflow-hidden">
         {/* Subtle Vignettes for smooth edge fade */}
-        <div className="pointer-events-none absolute left-0 top-0 bottom-0 w-20 sm:w-44 z-10 bg-gradient-to-r from-[rgb(var(--sand))] via-[rgb(var(--sand))]/80 to-transparent" />
-        <div className="pointer-events-none absolute right-0 top-0 bottom-0 w-20 sm:w-44 z-10 bg-gradient-to-l from-[rgb(var(--sand))] via-[rgb(var(--sand))]/80 to-transparent" />
+        <div className="pointer-events-none absolute left-0 top-0 bottom-0 w-20 sm:w-44 z-10 bg-gradient-to-r from-[rgb(var(--paper))] via-[rgb(var(--paper))]/80 to-transparent" />
+        <div className="pointer-events-none absolute right-0 top-0 bottom-0 w-20 sm:w-44 z-10 bg-gradient-to-l from-[rgb(var(--paper))] via-[rgb(var(--paper))]/80 to-transparent" />
 
         {/* Rail 01 Header Telemetry */}
         <div className="wrap mb-6 sm:mb-8 flex items-center justify-between text-xs mono text-graphite/70">
