@@ -460,13 +460,13 @@ export default function TechStackSection() {
         </div>
 
         {/* Track 1: Client Runtimes (Leftwards) */}
-        <div ref={track1Ref} className="marq-wrap py-4 mb-14 sm:mb-20 overflow-x-auto md:overflow-hidden scroll-smooth">
+        <div ref={track1Ref} className="marq-wrap py-4 mb-14 sm:mb-20 overflow-x-auto md:overflow-hidden scroll-smooth snap-x snap-mandatory md:snap-none px-5 md:px-0">
           <div className="marq" style={{ '--t': '38s' } as React.CSSProperties}>
             <div className="flex gap-6 sm:gap-7 pr-6 sm:pr-7 shrink-0">
               {TRACK_CLIENT.map((tech, idx) => (
                 <div
                   key={`client-a-${idx}`}
-                  className="group relative min-w-[280px] sm:min-w-[320px] max-w-[340px] p-4 sm:p-5 rounded-2xl bg-paper/90 backdrop-blur-md border border-line hover:border-ink/30 shadow-[0_4px_20px_-8px_rgba(0,0,0,0.06)] hover:shadow-[0_12px_28px_-6px_rgba(0,0,0,0.12)] transition-all duration-300 hover:-translate-y-1 hover:scale-[1.02] cursor-pointer"
+                  className="snap-start group relative min-w-[280px] sm:min-w-[320px] max-w-[340px] p-4 sm:p-5 rounded-2xl bg-paper/90 backdrop-blur-md border border-line hover:border-ink/30 shadow-[0_4px_20px_-8px_rgba(0,0,0,0.06)] hover:shadow-[0_12px_28px_-6px_rgba(0,0,0,0.12)] transition-all duration-300 hover:-translate-y-1 hover:scale-[1.02] cursor-pointer"
                 >
                   <div className="flex items-center justify-between mb-3">
                     <div className="w-10 h-10 rounded-xl bg-ink/5 flex items-center justify-center border border-line/60 group-hover:border-ink/20 transition-colors">
@@ -514,7 +514,7 @@ export default function TechStackSection() {
               {TRACK_CLIENT.map((tech, idx) => (
                 <div
                   key={`client-b-${idx}`}
-                  className="group relative min-w-[280px] sm:min-w-[320px] max-w-[340px] p-4 sm:p-5 rounded-2xl bg-paper/90 backdrop-blur-md border border-line hover:border-ink/30 shadow-[0_4px_20px_-8px_rgba(0,0,0,0.06)] hover:shadow-[0_12px_28px_-6px_rgba(0,0,0,0.12)] transition-all duration-300 hover:-translate-y-1 hover:scale-[1.02] cursor-pointer"
+                  className="snap-start group relative min-w-[280px] sm:min-w-[320px] max-w-[340px] p-4 sm:p-5 rounded-2xl bg-paper/90 backdrop-blur-md border border-line hover:border-ink/30 shadow-[0_4px_20px_-8px_rgba(0,0,0,0.06)] hover:shadow-[0_12px_28px_-6px_rgba(0,0,0,0.12)] transition-all duration-300 hover:-translate-y-1 hover:scale-[1.02] cursor-pointer"
                 >
                   <div className="flex items-center justify-between mb-3">
                     <div className="w-10 h-10 rounded-xl bg-ink/5 flex items-center justify-center border border-line/60 group-hover:border-ink/20 transition-colors">
@@ -588,13 +588,13 @@ export default function TechStackSection() {
         </div>
 
         {/* Track 2: Infra & Systems (Rightwards / Reverse direction, Dark Obsidian Cards) */}
-        <div ref={track2Ref} className="marq-wrap py-4 overflow-x-auto md:overflow-hidden scroll-smooth">
+        <div ref={track2Ref} className="marq-wrap py-4 overflow-x-auto md:overflow-hidden scroll-smooth snap-x snap-mandatory md:snap-none px-5 md:px-0">
           <div className="marq rev" style={{ '--t': '42s' } as React.CSSProperties}>
             <div className="flex gap-6 sm:gap-7 pr-6 sm:pr-7 shrink-0">
               {TRACK_INFRA.map((tech, idx) => (
                 <div
                   key={`infra-a-${idx}`}
-                  className="group relative min-w-[280px] sm:min-w-[320px] max-w-[340px] p-4 sm:p-5 rounded-2xl bg-[#161512] text-[#f4efe6] border border-white/10 hover:border-white/30 shadow-[0_4px_20px_-8px_rgba(0,0,0,0.3)] hover:shadow-[0_12px_28px_-6px_rgba(0,0,0,0.5)] transition-all duration-300 hover:-translate-y-1 hover:scale-[1.02] cursor-pointer"
+                  className="snap-start group relative min-w-[280px] sm:min-w-[320px] max-w-[340px] p-4 sm:p-5 rounded-2xl bg-[#161512] text-[#f4efe6] border border-white/10 hover:border-white/30 shadow-[0_4px_20px_-8px_rgba(0,0,0,0.3)] hover:shadow-[0_12px_28px_-6px_rgba(0,0,0,0.5)] transition-all duration-300 hover:-translate-y-1 hover:scale-[1.02] cursor-pointer"
                 >
                   <div className="flex items-center justify-between mb-3">
                     <div className="w-10 h-10 rounded-xl bg-white/10 flex items-center justify-center border border-white/15 group-hover:border-white/30 transition-colors">
@@ -642,7 +642,7 @@ export default function TechStackSection() {
               {TRACK_INFRA.map((tech, idx) => (
                 <div
                   key={`infra-b-${idx}`}
-                  className="group relative min-w-[280px] sm:min-w-[320px] max-w-[340px] p-4 sm:p-5 rounded-2xl bg-[#161512] text-[#f4efe6] border border-white/10 hover:border-white/30 shadow-[0_4px_20px_-8px_rgba(0,0,0,0.3)] hover:shadow-[0_12px_28px_-6px_rgba(0,0,0,0.5)] transition-all duration-300 hover:-translate-y-1 hover:scale-[1.02] cursor-pointer"
+                  className="snap-start group relative min-w-[280px] sm:min-w-[320px] max-w-[340px] p-4 sm:p-5 rounded-2xl bg-[#161512] text-[#f4efe6] border border-white/10 hover:border-white/30 shadow-[0_4px_20px_-8px_rgba(0,0,0,0.3)] hover:shadow-[0_12px_28px_-6px_rgba(0,0,0,0.5)] transition-all duration-300 hover:-translate-y-1 hover:scale-[1.02] cursor-pointer"
                 >
                   <div className="flex items-center justify-between mb-3">
                     <div className="w-10 h-10 rounded-xl bg-white/10 flex items-center justify-center border border-white/15 group-hover:border-white/30 transition-colors">
