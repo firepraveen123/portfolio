@@ -329,7 +329,7 @@ export default function HeroSection() {
 
       {/* Marquee Ticker */}
       <div className="border-y border-line py-4 bg-sand/60 marq-wrap overflow-hidden">
-        <div className="marq mono text-black dark:text-white font-semibold" style={{ '--t': '40s' } as React.CSSProperties}>
+        <div className="marq mono text-white font-semibold" style={{ '--t': '40s' } as React.CSSProperties}>
           <div className="flex gap-10 pr-10 shrink-0">
             {MARQUEE_TECH.map((item, i) => (
               <span key={`m1-${i}`} className="inline-flex items-center gap-10">
