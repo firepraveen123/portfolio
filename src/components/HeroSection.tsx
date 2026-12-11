@@ -202,13 +202,10 @@ export default function HeroSection() {
           {/* Right Column: Unique Interactive Developer ID Console & Portrait */}
           <div className="lg:col-span-5 xl:col-span-6 flex justify-center lg:justify-end rv in">
             <div className="relative w-full max-w-[520px] sm:max-w-[580px] lg:max-w-[620px] xl:max-w-[660px] group">
-              {/* Ambient Glow Halo */}
-              <div className="absolute -inset-2 rounded-[2.5rem] bg-gradient-to-tr from-verm/20 via-emerald-500/15 to-transparent blur-2xl opacity-60 group-hover:opacity-100 transition-opacity duration-700 -z-10" />
-
               {/* Unique Developer Hardware Console Frame */}
-              <div className="relative rounded-[2.2rem] sm:rounded-[2.5rem] border border-line bg-paper/90 dark:bg-cream/90 backdrop-blur-xl shadow-2xl overflow-hidden transition-all duration-300 hover:border-ink/30">
+              <div className="relative rounded-[2.2rem] sm:rounded-[2.5rem] bg-transparent overflow-hidden transition-all duration-300">
                 {/* Console Top Window Header */}
-                <div className="flex items-center justify-between px-4 sm:px-5 py-3 border-b border-line/80 bg-sand/40 dark:bg-paper/40">
+                <div className="flex items-center justify-between px-4 sm:px-5 py-3 border-b border-line/40 bg-transparent">
                   <div className="flex items-center gap-1.5">
                     <span className="w-2.5 h-2.5 rounded-full bg-verm/80" />
                     <span className="w-2.5 h-2.5 rounded-full bg-yellow-400/80" />
@@ -251,7 +248,7 @@ export default function HeroSection() {
                 </div>
 
                 {/* Interactive Console Telemetry Deck (Cleanly Positioned Beneath the Photo) */}
-                <div className="p-4 sm:p-5 border-t border-line/80 space-y-3 bg-paper/60 dark:bg-black/20">
+                <div className="p-4 sm:p-5 border-t border-line/40 space-y-3 bg-transparent">
                   {/* 3 Interactive Mode Tabs */}
                   <div className="grid grid-cols-3 gap-1.5 bg-sand/60 dark:bg-paper/40 p-1 rounded-xl border border-line/70" role="tablist" aria-label="Workstation View Modes">
                     <button
