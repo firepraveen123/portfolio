@@ -40,6 +40,7 @@ export const metadata: Metadata = {
     template: '%s | Praveen Kumar Selvan',
   },
   
+  
   description:
     "Explore Praveen Kumar Selvan's portfolio. Front-End Developer with 4+ years of experience in React.js, Next.js, TypeScript, and modern web application development. View projects, technical skills and professional experience.",
   keywords: [
