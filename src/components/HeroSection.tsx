@@ -91,7 +91,7 @@ export default function HeroSection() {
       {/* Subtle Hero Background Portrait */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute inset-0 bg-cover bg-center bg-no-repeat opacity-[0.07] dark:opacity-[0.12] mix-blend-multiply dark:mix-blend-screen"
+        className="pointer-events-none absolute inset-0 bg-cover bg-top bg-no-repeat opacity-20 dark:opacity-25"
         style={{ backgroundImage: "url('/images/praveen-hero-bg.jpg')" }}
       />
       {/* Background typographic watermark */}
