@@ -210,6 +210,7 @@ body {
   background: rgb(var(--paper));
   color: rgb(var(--ink));
   overscroll-behavior: none;
+  overflow-x: hidden;
   transition: background 0.4s, color 0.4s;
 }
 

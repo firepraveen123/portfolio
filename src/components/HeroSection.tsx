@@ -130,11 +130,11 @@ export default function HeroSection() {
             </div>
 
             <h1 className="fd font-medium leading-[1.15] tracking-[-0.03em] rv in text-ink">
-              <span className="block text-[clamp(1.9rem,4vw,3.5rem)] whitespace-nowrap">
+              <span className="block text-[clamp(1.5rem,4vw,3.5rem)] sm:whitespace-nowrap">
                 Hey, I’m Praveen Kumar Selvan.
               </span>
-              <span className="block h-[1.35em] text-[clamp(1.6rem,3.4vw,3rem)] whitespace-nowrap overflow-hidden">
-                <em className="italic font-normal text-verm whitespace-nowrap" id="type">
+              <span className="block min-h-[1.35em] text-[clamp(1.35rem,3.4vw,3rem)] sm:whitespace-nowrap overflow-hidden">
+                <em className="italic font-normal text-verm sm:whitespace-nowrap" id="type">
                   {typedText}
                 </em>
                 <span className="caret" />
