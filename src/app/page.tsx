@@ -7,7 +7,6 @@ import HeroSection from '@/components/HeroSection';
 import ImpactSection from '@/components/ImpactSection';
 import SelectedWorksSection from '@/components/SelectedWorksSection';
 import MarketingSitesSection from '@/components/MarketingSitesSection';
-import CraftPhilosophySection from '@/components/CraftPhilosophySection';
 import TechStackSection from '@/components/TechStackSection';
 import EngineeringJourneySection from '@/components/EngineeringJourneySection';
 import SkillsMatrixSection from '@/components/SkillsMatrixSection';
@@ -35,7 +34,6 @@ export default function Home() {
         <ImpactSection />
         <SelectedWorksSection />
         <MarketingSitesSection />
-        <CraftPhilosophySection />
         <TechStackSection />
         <EngineeringJourneySection />
         <SkillsMatrixSection />

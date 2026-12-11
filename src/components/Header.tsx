@@ -7,7 +7,6 @@ const NAV_ITEMS = [
   { label: 'Impact', href: '#impact' },
   { label: 'Works', href: '#selected-works' },
   { label: 'Sites', href: '#marketing-sites' },
-  { label: 'Craft', href: '#craft-and-philosophy' },
   { label: 'Toolkit', href: '#tech-and-stack' },
   { label: 'Journey', href: '#engineering-journey' },
   { label: 'Skills', href: '#skills-matrix' },
