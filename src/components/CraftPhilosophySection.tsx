@@ -340,14 +340,16 @@ export default function CraftPhilosophySection() {
                   </div>
 
                   {/* 4 State Node Tabs */}
-                  <div className="grid grid-cols-4 gap-1.5 mb-4">
+                  <div className="grid grid-cols-4 gap-1.5 mb-4" role="tablist" aria-label="FSM State Selector">
                     {FSM_STEPS.map((step) => {
                       const isActive = activeFsm === step.key;
                       return (
                         <button
                           key={step.key}
+                          role="tab"
+                          aria-selected={isActive}
                           onClick={() => setActiveFsm(step.key)}
-                          className={`py-2 px-1 rounded-lg text-center transition-all cursor-pointer text-[10px] font-semibold border ${
+                          className={`py-2 px-1 rounded-lg text-center transition-all cursor-pointer text-[10px] font-semibold border focus-visible:ring-2 focus-visible:ring-verm focus-visible:outline-none ${
                             isActive
                               ? 'bg-teal-500/20 border-teal-400 text-teal-300 shadow-sm'
                               : 'bg-white/5 border-white/10 text-[#f4efe6]/60 hover:text-[#f4efe6] hover:bg-white/10'
@@ -453,10 +455,12 @@ export default function CraftPhilosophySection() {
                   </div>
 
                   {/* 3 Inspection Modes */}
-                  <div className="grid grid-cols-3 gap-1.5 mb-4">
+                  <div className="grid grid-cols-3 gap-1.5 mb-4" role="tablist" aria-label="Accessibility Mode Selector">
                     <button
+                      role="tab"
+                      aria-selected={a11yTab === 'contrast'}
                       onClick={() => setA11yTab('contrast')}
-                      className={`py-2 px-1 rounded-lg text-center transition-all cursor-pointer text-[10px] font-semibold border ${
+                      className={`py-2 px-1 rounded-lg text-center transition-all cursor-pointer text-[10px] font-semibold border focus-visible:ring-2 focus-visible:ring-verm focus-visible:outline-none ${
                         a11yTab === 'contrast'
                           ? 'bg-indigo-500/20 border-indigo-400 text-indigo-300'
                           : 'bg-white/5 border-white/10 text-[#f4efe6]/60 hover:text-[#f4efe6]'
@@ -465,8 +469,10 @@ export default function CraftPhilosophySection() {
                       Contrast
                     </button>
                     <button
+                      role="tab"
+                      aria-selected={a11yTab === 'focus'}
                       onClick={() => setA11yTab('focus')}
-                      className={`py-2 px-1 rounded-lg text-center transition-all cursor-pointer text-[10px] font-semibold border ${
+                      className={`py-2 px-1 rounded-lg text-center transition-all cursor-pointer text-[10px] font-semibold border focus-visible:ring-2 focus-visible:ring-verm focus-visible:outline-none ${
                         a11yTab === 'focus'
                           ? 'bg-indigo-500/20 border-indigo-400 text-indigo-300'
                           : 'bg-white/5 border-white/10 text-[#f4efe6]/60 hover:text-[#f4efe6]'
@@ -475,8 +481,10 @@ export default function CraftPhilosophySection() {
                       Focus Ring
                     </button>
                     <button
+                      role="tab"
+                      aria-selected={a11yTab === 'screenreader'}
                       onClick={() => setA11yTab('screenreader')}
-                      className={`py-2 px-1 rounded-lg text-center transition-all cursor-pointer text-[10px] font-semibold border ${
+                      className={`py-2 px-1 rounded-lg text-center transition-all cursor-pointer text-[10px] font-semibold border focus-visible:ring-2 focus-visible:ring-verm focus-visible:outline-none ${
                         a11yTab === 'screenreader'
                           ? 'bg-indigo-500/20 border-indigo-400 text-indigo-300'
                           : 'bg-white/5 border-white/10 text-[#f4efe6]/60 hover:text-[#f4efe6]'

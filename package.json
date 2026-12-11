@@ -6,7 +6,10 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint"
+    "lint": "next lint",
+    "ui-ux:search": "python3 tools/ui-ux-pro-max/scripts/search.py",
+    "ui-ux:design-system": "python3 tools/ui-ux-pro-max/scripts/search.py \"developer portfolio front-end engineer design systems\" --design-system -p \"Praveen Kumar Portfolio\"",
+    "ui-ux:persist": "python3 tools/ui-ux-pro-max/scripts/search.py \"developer portfolio front-end engineer design systems\" --design-system --persist -p \"Praveen Kumar Portfolio\" --output-dir \".\""
   },
   "dependencies": {
     "@types/node": "^26.6.6",

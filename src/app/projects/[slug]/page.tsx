@@ -645,7 +645,7 @@ export default async function ProjectDetailPage({ params }: PageProps) {
       </header>
 
       {/* Main Container */}
-      <main className="wrap py-8 sm:py-12">
+      <main id="main-content" tabIndex={-1} className="wrap py-8 sm:py-12 outline-none">
         {/* ========================================================= */}
         {/* EDITORIAL HEADER & ARCHIVAL MASTHEAD (Matching Screenshot) */}
         {/* ========================================================= */}

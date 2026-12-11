@@ -89,8 +89,18 @@ export default function SkillsMatrixSection() {
             return (
               <div
                 key={cat.num}
+                role="button"
+                tabIndex={0}
+                aria-label={`Toggle details for ${cat.title}`}
+                aria-pressed={isFlipped}
                 onClick={() => toggleFlip(index)}
-                className={`flip rv in ${isFlipped ? 'on' : ''}`}
+                onKeyDown={(e) => {
+                  if (e.key === 'Enter' || e.key === ' ') {
+                    e.preventDefault();
+                    toggleFlip(index);
+                  }
+                }}
+                className={`flip rv in focus-visible:ring-2 focus-visible:ring-verm focus-visible:outline-none rounded-2xl ${isFlipped ? 'on' : ''}`}
                 style={{ '--d': cat.delay } as React.CSSProperties}
               >
                 <div>
