@@ -201,7 +201,7 @@ export default function HeroSection() {
 
           {/* Right Column: Unique Interactive Developer ID Console & Portrait */}
           <div className="lg:col-span-5 xl:col-span-6 flex justify-center lg:justify-end rv in">
-            <div className="relative w-full max-w-[460px] sm:max-w-[500px] lg:max-w-[520px] xl:max-w-[550px] group">
+            <div className="relative w-full max-w-[520px] sm:max-w-[580px] lg:max-w-[620px] xl:max-w-[660px] group">
               {/* Ambient Glow Halo */}
               <div className="absolute -inset-2 rounded-[2.5rem] bg-gradient-to-tr from-verm/20 via-emerald-500/15 to-transparent blur-2xl opacity-60 group-hover:opacity-100 transition-opacity duration-700 -z-10" />
 
