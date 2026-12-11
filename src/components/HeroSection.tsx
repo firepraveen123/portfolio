@@ -125,7 +125,7 @@ export default function HeroSection() {
             <div className="flex items-center gap-2">
               <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs mono font-semibold bg-verm/10 text-verm border border-verm/20">
                 <Code2 className="w-3.5 h-3.5" />
-                FULL STACK DEVELOPER · REACT.JS · NEXT.JS · NODE.JS
+                FRONT-END DEVELOPER · REACT.JS · NEXT.JS · TYPESCRIPT
               </span>
             </div>
 
@@ -142,14 +142,14 @@ export default function HeroSection() {
             </h1>
 
             <h2 className="text-sm sm:text-base font-medium text-ink/90 tracking-tight rv in">
-              Full Stack Developer in Bangalore and Dharmapuri, Tamil Nadu
+              Front-End Developer in Bangalore and Dharmapuri, Tamil Nadu
             </h2>
 
             <p className="text-base sm:text-lg text-graphite max-w-2xl leading-relaxed rv in">
-              Full Stack Developer with 4+ years of experience building modern,
+              Front-End Developer with 4+ years of experience building modern,
               responsive, and scalable web applications using React.js, Next.js,
-              Node.js, TypeScript, and REST APIs. Working across Bangalore,
-              Karnataka and Dharmapuri, Tamil Nadu.
+              TypeScript, and REST APIs. Working across Bangalore, Karnataka and
+              Dharmapuri, Tamil Nadu.
             </p>
 
             {/* Floating Tech Chips */}
@@ -214,7 +214,7 @@ export default function HeroSection() {
                 <div className="relative w-full aspect-[4/3.5] overflow-hidden bg-black">
                   <img
                     src="/images/praveen-hero.jpg"
-                    alt="Praveen Kumar Selvan — Full Stack Developer"
+                    alt="Praveen Kumar Selvan — Front-End Developer"
                     className="w-full h-full object-cover object-center transition-transform duration-700 ease-out group-hover:scale-105"
                   />
 
