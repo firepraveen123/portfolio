@@ -452,10 +452,10 @@ export default function SelectedWorksSection() {
             <article
               key={s.num}
               className={`rounded-3xl border border-line bg-cream p-6 sm:p-8 flex flex-col justify-between gap-6 transition-all duration-200 hover:border-verm/60 hover:shadow-lg ${
-                i === 0 ? "lg:col-span-2 lg:grid lg:grid-cols-12 lg:items-center lg:gap-8" : ""
+                i === 0 ? "lg:col-span-2" : ""
               }`}
             >
-              <div className={i === 0 ? "lg:col-span-7 space-y-4" : "space-y-4"}>
+              <div className="space-y-4">
                 <div className="flex items-center justify-between gap-2">
                   <span className="mono text-xs font-semibold text-verm">
                     {s.kicker}
@@ -496,10 +496,6 @@ export default function SelectedWorksSection() {
                     </span>
                   ))}
                 </div>
-              </div>
-
-              <div className={i === 0 ? "lg:col-span-5" : ""}>
-                {s.mockup}
               </div>
             </article>
           ))}
