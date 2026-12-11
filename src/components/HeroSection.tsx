@@ -207,11 +207,11 @@ export default function HeroSection() {
 
           {/* Right Column: Unique Interactive Developer ID Console & Portrait */}
           <div className="lg:col-span-5 xl:col-span-6 flex justify-center lg:justify-end rv in">
-            <div className="relative w-full max-w-[340px] sm:max-w-[380px] lg:max-w-[420px] group">
+            <div className="relative w-full max-w-[400px] sm:max-w-[440px] lg:max-w-[480px] group">
               {/* Unique Developer Hardware Console Frame */}
               <div className="relative rounded-[2.2rem] sm:rounded-[2.5rem] bg-transparent overflow-hidden transition-all duration-300">
                 {/* Photo Viewport: Focused on Praveen's Face with Zero Obstruction */}
-                <div className="relative w-full aspect-[4/3.2] overflow-hidden bg-black">
+                <div className="relative w-full aspect-[4/3.5] overflow-hidden bg-black">
                   <img
                     src="/images/praveen-hero.jpg"
                     alt="Praveen Kumar Selvan — Full Stack Developer"
