@@ -39,6 +39,7 @@ export const metadata: Metadata = {
     default: 'Front-End Developer in Bangalore & Dharmapuri | Praveen Kumar Selvan',
     template: '%s | Praveen Kumar Selvan',
   },
+  
   description:
     "Explore Praveen Kumar Selvan's portfolio. Front-End Developer with 4+ years of experience in React.js, Next.js, TypeScript, and modern web application development. View projects, technical skills and professional experience.",
   keywords: [
