@@ -402,7 +402,7 @@ export default function TechStackSection() {
   const [selectedTab, setSelectedTab] = useState(0);
 
   return (
-    <section id="tech-and-stack" className="py-24 bg-sand/70 border-y border-line overflow-hidden">
+    <section id="tech-and-stack" className="theme-neon py-24 border-y border-line overflow-hidden">
       <div className="wrap">
         <div className="kicker">
           <span className="mono text-verm font-semibold">04 // Toolkit &amp; Proficiencies</span>

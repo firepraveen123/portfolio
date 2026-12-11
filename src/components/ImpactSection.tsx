@@ -61,7 +61,7 @@ export default function ImpactSection() {
   const bundleRedCount = useCountUp(20, 1800, isVisible);
 
   return (
-    <section id="impact" className="band-dark py-24">
+    <section id="impact" className="theme-neon py-24">
       <div className="wrap">
         <div className="kicker">
           <span className="mono text-verm font-semibold">01 // Production Ledger</span>

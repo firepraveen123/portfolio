@@ -87,7 +87,7 @@ export default function HeroSection() {
   }, []);
 
   return (
-    <section id="hero" className="relative overflow-hidden pt-16">
+    <section id="hero" className="theme-emerald relative overflow-hidden pt-16">
       {/* Background typographic watermark */}
       <div
         id="wm"
