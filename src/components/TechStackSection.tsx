@@ -402,7 +402,7 @@ export default function TechStackSection() {
   const [selectedTab, setSelectedTab] = useState(0);
 
   return (
-    <section id="tech-and-stack" className="py-24 bg-sand/70 border-y border-line overflow-hidden">
+    <section id="tech-and-stack" className="theme-mocha py-24 border-y border-line overflow-hidden">
       <div className="wrap">
         <div className="kicker">
           <span className="mono text-verm font-semibold">04 // Toolkit &amp; Proficiencies</span>
@@ -419,8 +419,6 @@ export default function TechStackSection() {
       {/* Unique Tactile Architecture Rails */}
       <div className="relative my-14 sm:my-20 mb-24 sm:mb-32 overflow-hidden">
         {/* Subtle Vignettes for smooth edge fade */}
-        <div className="pointer-events-none absolute left-0 top-0 bottom-0 w-20 sm:w-44 z-10 bg-gradient-to-r from-[rgb(var(--sand))] via-[rgb(var(--sand))]/80 to-transparent" />
-        <div className="pointer-events-none absolute right-0 top-0 bottom-0 w-20 sm:w-44 z-10 bg-gradient-to-l from-[rgb(var(--sand))] via-[rgb(var(--sand))]/80 to-transparent" />
 
         {/* Rail 01 Header Telemetry */}
         <div className="wrap mb-6 sm:mb-8 flex items-center justify-between text-xs mono text-graphite/70">
@@ -679,7 +677,7 @@ export default function TechStackSection() {
 
           <div className="p-4 sm:p-7 md:p-9">
             {/* Subsystem Switcher Bar */}
-            <div className="flex flex-col sm:flex-row items-stretch gap-2.5 p-1.5 rounded-xl bg-white/[0.04] border border-white/10 mb-8">
+            <div className="flex flex-col sm:flex-row items-stretch gap-2.5 p-1.5 rounded-xl bg-white/[0.04] border border-white/10 mb-8" role="tablist" aria-label="Tech Stack Categories">
               {TABS.map((tab) => {
                 const isOn = selectedTab === tab.id;
                 return (

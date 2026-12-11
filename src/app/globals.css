@@ -5,27 +5,28 @@
 @tailwind utilities;
 
 :root {
-  --paper: 244 239 230;
-  --ink: 20 19 15;
-  --graphite: 90 86 77;
-  --cream: 251 248 242;
-  --sand: 234 227 214;
-  --line: 214 206 190;
-  --verm: 228 71 43;
-  --teal: 15 92 87;
+  /* Emerald (#0F5C45), White (#FFFFFF), Tangerine (#F28C28) */
+  --paper: 255 255 255;
+  --ink: 10 61 46;
+  --graphite: 59 110 92;
+  --cream: 244 249 247;
+  --sand: 230 242 238;
+  --line: 200 223 215;
+  --verm: 242 140 40;
+  --teal: 15 92 69;
   --ok: 46 158 91;
 
   /* UI/UX Pro Max Design System Tokens */
-  --color-primary: #4F46E5;
+  --color-primary: #0F5C45;
   --color-on-primary: #FFFFFF;
-  --color-secondary: #6366F1;
-  --color-accent: #E4472B;
-  --color-background: #F4EFE6;
-  --color-foreground: #14130F;
-  --color-card: #FBF8F2;
-  --color-muted: #5A564D;
-  --color-border: #D6CEBE;
-  --color-ring: #E4472B;
+  --color-secondary: #FFFFFF;
+  --color-accent: #F28C28;
+  --color-background: #FFFFFF;
+  --color-foreground: #0A3D2E;
+  --color-card: #F4F9F7;
+  --color-muted: #3B6E5C;
+  --color-border: #C8DFD7;
+  --color-ring: #F28C28;
 }
 
 html {
@@ -33,23 +34,23 @@ html {
 }
 
 html.dark {
-  --paper: 15 14 11;
-  --ink: 244 239 230;
-  --graphite: 168 162 150;
-  --cream: 26 24 20;
-  --sand: 34 31 26;
-  --line: 46 43 36;
-  --verm: 255 100 69;
-  --teal: 63 184 175;
+  --paper: 10 46 35;
+  --ink: 255 255 255;
+  --graphite: 184 212 202;
+  --cream: 15 61 47;
+  --sand: 20 77 59;
+  --line: 30 102 79;
+  --verm: 242 140 40;
+  --teal: 52 211 153;
   --ok: 70 200 120;
 
   /* UI/UX Pro Max Dark Mode Tokens */
-  --color-background: #0F0E0B;
-  --color-foreground: #F4EFE6;
-  --color-card: #1A1814;
-  --color-muted: #A8A296;
-  --color-border: #2E2B24;
-  --color-ring: #FF6445;
+  --color-background: #0A2E23;
+  --color-foreground: #FFFFFF;
+  --color-card: #0F3D2F;
+  --color-muted: #B8D4CA;
+  --color-border: #1E664F;
+  --color-ring: #F28C28;
 }
 
 .band-dark {
@@ -64,6 +65,92 @@ html.dark {
   --ok: 70 200 120;
   background: rgb(var(--paper));
   color: rgb(var(--ink));
+}
+
+/* Section-specific Palettes */
+.theme-emerald {
+  --paper: 255 255 255;
+  --ink: 10 61 46;
+  --graphite: 59 110 92;
+  --cream: 244 249 247;
+  --sand: 230 242 238;
+  --line: 200 223 215;
+  --verm: 242 140 40;
+  --teal: 15 92 69;
+  background: rgb(var(--paper));
+  color: rgb(var(--ink));
+}
+
+html.dark .theme-emerald {
+  --paper: 10 46 35;
+  --ink: 255 255 255;
+  --graphite: 184 212 202;
+  --cream: 15 61 47;
+  --sand: 20 77 59;
+  --line: 30 102 79;
+  --verm: 242 140 40;
+  --teal: 52 211 153;
+}
+
+.theme-mocha {
+  --paper: 250 244 232;
+  --ink: 44 33 23;
+  --graphite: 91 70 50;
+  --cream: 255 251 242;
+  --sand: 244 217 160;
+  --line: 223 201 164;
+  --verm: 200 121 44;
+  --teal: 91 70 50;
+  background: rgb(var(--paper));
+  color: rgb(var(--ink));
+}
+
+html.dark .theme-mocha {
+  --paper: 30 23 16;
+  --ink: 244 217 160;
+  --graphite: 212 188 145;
+  --cream: 43 33 23;
+  --sand: 58 45 32;
+  --line: 91 70 50;
+  --verm: 200 121 44;
+  --teal: 244 217 160;
+}
+
+.theme-neon {
+  --paper: 0 0 0;
+  --ink: 255 255 255;
+  --graphite: 163 177 198;
+  --cream: 14 14 18;
+  --sand: 24 24 32;
+  --line: 42 42 54;
+  --verm: 252 29 149;
+  --teal: 0 163 254;
+  background: rgb(var(--paper));
+  color: rgb(var(--ink));
+}
+
+.theme-aubergine {
+  --paper: 221 227 232;
+  --ink: 58 15 52;
+  --graphite: 92 46 86;
+  --cream: 241 244 247;
+  --sand: 205 213 220;
+  --line: 182 191 200;
+  --verm: 234 170 0;
+  --teal: 58 15 52;
+  background: rgb(var(--paper));
+  color: rgb(var(--ink));
+}
+
+html.dark .theme-aubergine {
+  --paper: 58 15 52;
+  --ink: 221 227 232;
+  --graphite: 196 181 194;
+  --cream: 74 22 67;
+  --sand: 90 29 82;
+  --line: 118 45 109;
+  --verm: 234 170 0;
+  --teal: 221 227 232;
 }
 
 html.dark .band-dark {

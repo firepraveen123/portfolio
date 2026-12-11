@@ -34,7 +34,7 @@ export default function ContactSection({ onShowToast }: ContactSectionProps) {
   };
 
   return (
-    <section id="contact" className="band-dark py-24 overflow-hidden relative">
+    <section id="contact" className="theme-aubergine py-24 overflow-hidden relative">
       {/* Background Marquee Text */}
       <div className="marq-wrap absolute top-6 left-0 w-full opacity-[0.07] pointer-events-none select-none">
         <div className="marq" style={{ '--t': '60s' } as React.CSSProperties}>

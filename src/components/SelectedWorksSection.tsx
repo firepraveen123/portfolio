@@ -279,6 +279,21 @@ const SLIDES = [
       </div>
     ),
   },
+  {
+    num: '08',
+    slug: 'impressive-tattoo-studioz',
+    themeClass: 's8',
+    kicker: 'CASE 08 · FREELANCE CRM & STUDIO OPS',
+    title: 'Impressive Tattoo Studioz — Customer Management Software',
+    desc: 'Custom full-stack customer management, WhatsApp campaign, and studio analytics platform built with Next.js and MongoDB for Impressive Tattoo Studioz.',
+    features: [
+      { bold: 'MongoDB CRM', text: 'Auto-ID client intake with duplicate WhatsApp number blocking and tattoo profile tracking.' },
+      { bold: 'WhatsApp Cloud API', text: 'Automated WhatsApp campaigns, offer management, and 7-day healing check-ins.' },
+      { bold: 'Reports & Analytics', text: 'Live MongoDB registration trends, style interest breakdown, and delivery funnel.' },
+    ],
+    tags: ['Next.js', 'MongoDB', 'TypeScript', 'WhatsApp API', 'Vercel'],
+    mockup: null,
+  },
 ];
 
 export default function SelectedWorksSection() {
@@ -426,170 +441,79 @@ export default function SelectedWorksSection() {
     <section
       id="selected-works"
       ref={sectionRef}
-      onTouchStart={handleTouchStart}
-      onTouchEnd={handleTouchEnd}
-      className="min-h-screen py-10 md:py-16 flex flex-col justify-between overflow-hidden"
+      className="theme-mocha py-20 md:py-28 overflow-hidden"
     >
-      <div className="w-full flex flex-col justify-between h-full wrap">
+      <div className="wrap">
         {/* Top Header Row */}
-        <div className="w-full shrink-0 mb-3">
-          <div className="kicker !mb-3">
+        <div className="mb-12">
+          <div className="kicker !mb-4">
             <span className="mono text-verm font-semibold">02 // Selected Cases</span>
-            <span className="mono text-graphite">1 scroll = 1 project dispatch</span>
+            <span className="mono text-graphite">08 Production Systems</span>
           </div>
 
           <div className="flex flex-wrap items-end justify-between gap-4">
             <h2 className="fd font-medium tracking-tight text-3xl md:text-5xl lg:text-6xl max-w-3xl leading-tight">
               Systems engineered for precision, speed &amp; human scale.
             </h2>
-            <div className="flex items-center gap-4">
-              <span className="mono text-graphite text-sm">
-                <b id="cnt" className="text-ink text-lg font-semibold">
-                  {String(currentIndex + 1).padStart(2, '0')}
-                </b>{' '}
-                / 07
-              </span>
-              <button
-                id="prev"
-                onClick={() => goToSlide(currentIndex - 1)}
-                className="w-12 h-12 rounded-full border border-ink flex items-center justify-center hover:bg-ink hover:text-paper transition cursor-pointer"
-                aria-label="Previous"
-              >
-                <ArrowLeft className="w-5 h-5" />
-              </button>
-              <button
-                id="next"
-                onClick={() => goToSlide(currentIndex + 1)}
-                className="w-12 h-12 rounded-full border border-ink flex items-center justify-center hover:bg-ink hover:text-paper transition cursor-pointer"
-                aria-label="Next"
-              >
-                <ArrowRight className="w-5 h-5" />
-              </button>
-            </div>
+            <span className="mono text-graphite text-sm">
+              <b className="text-ink text-lg font-semibold">08</b> Case Studies
+            </span>
           </div>
         </div>
 
-        {/* Carousel Viewport: 1 step per project with smooth CSS transform */}
-        <div ref={viewportRef} className="w-full overflow-hidden my-auto py-3">
-          <div
-            className="flex gap-8 select-none items-stretch will-change-transform"
-            style={{
-              transform: slideWidth > 0 ? `translate3d(-${currentIndex * (slideWidth + 32)}px, 0, 0)` : undefined,
-              transition: 'transform 0.65s cubic-bezier(0.16, 1, 0.3, 1)',
-            }}
-          >
-            {SLIDES.map((slide, index) => {
-              const isAct = index === currentIndex;
-              return (
-                <article
-                  key={slide.num}
-                  className={`slide shrink-0 !p-5 sm:!p-8 md:!p-12 lg:!p-14 ${slide.themeClass} ${
-                    isAct ? 'act' : ''
-                  }`}
-                  style={{
-                    width: slideWidth > 0 ? `${slideWidth}px` : '100%',
-                    minHeight: '480px',
-                  }}
-                >
-                  <span className="bignum !text-[8rem] sm:!text-[12rem] md:!text-[18rem] -top-6 right-4 select-none pointer-events-none opacity-10">
-                    {slide.num}
+        {/* Clean 2-Column Bento Grid (No Carousel) */}
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
+          {SLIDES.map((s, i) => (
+            <article
+              key={s.num}
+              className={`group rounded-3xl border border-line bg-cream p-6 sm:p-8 flex flex-col justify-between gap-6 transition-all duration-300 ease-out hover:-translate-y-1.5 hover:border-verm/70 hover:shadow-xl active:scale-[0.985] active:translate-y-0 cursor-pointer ${
+                i === 0 ? "lg:col-span-2" : ""
+              }`}
+            >
+              <div className="space-y-4">
+                <div className="flex items-center justify-between gap-2">
+                  <span className="mono text-xs font-semibold text-verm">
+                    {s.kicker}
                   </span>
+                  <span className="fd text-2xl font-bold text-ink/15 transition-colors duration-300 group-hover:text-verm/40">{s.num}</span>
+                </div>
 
-                  <div className="flex flex-col justify-between gap-4 relative z-10 h-full">
-                    <div>
-                      <div className="mono text-xs md:text-sm mb-2">
-                        <span className="text-verm font-semibold">
-                          {slide.kicker.split(' · ')[0]}
-                        </span>{' '}
-                        ·{' '}
-                        <span className="text-graphite">
-                          {slide.kicker.split(' · ')[1]}
-                        </span>
-                      </div>
+                <h3 className="fd font-medium text-2xl sm:text-3xl leading-tight text-ink">
+                  {s.title}
+                </h3>
 
-                      <Link
-                        href={`/projects/${slide.slug}`}
-                        className="group inline-block"
-                      >
-                        <h3 className="fd text-3xl md:text-4xl lg:text-5xl font-medium leading-[1.15] mb-3 group-hover:text-verm transition-colors">
-                          {slide.title}
-                        </h3>
-                      </Link>
+                <p className="text-sm sm:text-base text-graphite leading-relaxed">
+                  {s.desc}
+                </p>
 
-                      <p className="text-graphite text-base md:text-lg leading-relaxed max-w-2xl mb-4">
-                        {slide.desc}
-                      </p>
-                    </div>
+                <ul className="space-y-2 pt-1">
+                  {s.features.map((b, idx) => (
+                    <li key={idx} className="flex items-start gap-2.5 text-sm text-ink/90">
+                      <Check className="w-4 h-4 text-verm shrink-0 mt-0.5" />
+                      <span>
+                        <strong className="font-semibold">{b.bold}:</strong> {b.text}
+                      </span>
+                    </li>
+                  ))}
+                </ul>
 
-                    <ul className="text-sm md:text-base space-y-2 max-w-2xl">
-                      {slide.features.map((f, fi) => (
-                        <li key={fi} className="flex gap-3 items-start">
-                          <Check className="w-5 h-5 text-teal shrink-0 mt-0.5 stroke-[2.5]" />
-                          <span>
-                            <b>{f.bold} </b>
-                            {f.text}
-                          </span>
-                        </li>
-                      ))}
-                    </ul>
-
-                    <div className="flex flex-wrap items-center gap-3 pt-3">
-                      <Link
-                        href={`/projects/${slide.slug}`}
-                        className="btn btn-solid !py-2.5 !px-5 text-xs inline-flex items-center gap-2 group shadow-md"
-                      >
-                        View Project Details
-                        <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
-                      </Link>
-                      <div className="flex flex-wrap gap-1.5">
-                        {slide.tags.map((tag) => (
-                          <span key={tag} className="pill pill-t !text-xs !py-1.5 !px-3">
-                            {tag}
-                          </span>
-                        ))}
-                      </div>
-                    </div>
-                  </div>
-
+                <div className="flex flex-wrap items-center gap-2 pt-2">
                   <Link
-                    href={`/projects/${slide.slug}`}
-                    className="relative z-10 flex items-center justify-center w-full cursor-pointer group"
-                    title={`View ${slide.title} Architecture Details`}
+                    href={`/projects/${s.slug}`}
+                    className="btn btn-solid text-xs"
                   >
-                    <div className="w-full transition-transform duration-300 group-hover:scale-[1.02]">
-                      {slide.mockup}
-                    </div>
+                    <span>View Project Details</span>
+                    <ArrowRight className="w-3.5 h-3.5 transition-transform duration-300 group-hover:translate-x-1" />
                   </Link>
-                </article>
-              );
-            })}
-          </div>
-        </div>
-
-        {/* Bottom Bar: Progress line and dot indicators */}
-        <div className="w-full shrink-0 mt-3 flex items-center gap-4">
-          <div className="flex-1 h-1.5 bg-line relative overflow-hidden rounded-full">
-            <div
-              id="sp"
-              className="absolute inset-y-0 left-0 bg-verm transition-all duration-300 rounded-full"
-              style={{ width: `${progressPct}%` }}
-            />
-          </div>
-
-          <div id="dots" className="flex gap-2.5">
-            {SLIDES.map((_, i) => (
-              <button
-                key={i}
-                onClick={() => goToSlide(i)}
-                className="w-3 h-3 rounded-full bg-line transition-all cursor-pointer"
-                style={{
-                  background: i === currentIndex ? 'rgb(var(--verm))' : undefined,
-                  transform: i === currentIndex ? 'scale(1.4)' : undefined,
-                }}
-                aria-label={`Slide ${i + 1}`}
-              />
-            ))}
-          </div>
+                  {s.tags.slice(0, 4).map((p) => (
+                    <span key={p} className="pill text-[10px]">
+                      {p}
+                    </span>
+                  ))}
+                </div>
+              </div>
+            </article>
+          ))}
         </div>
       </div>
     </section>
