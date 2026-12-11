@@ -39,6 +39,7 @@ export const metadata: Metadata = {
     default: 'Front-End Developer in Bangalore & Dharmapuri | Praveen Kumar Selvan',
     template: '%s | Praveen Kumar Selvan',
   },
+  
   description:
     "Explore Praveen Kumar Selvan's portfolio. Front-End Developer with 4+ years of experience in React.js, Next.js, TypeScript, and modern web application development. View projects, technical skills and professional experience.",
   keywords: [
@@ -66,14 +67,14 @@ export const metadata: Metadata = {
     siteName: 'Praveen Kumar Selvan',
     locale: 'en_IN',
     type: 'website',
-    images: ['/images/praveen-hero.jpg'],
+    images: ['/images/praveen-hero.jpg?v=2'],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Praveen Kumar Selvan | Front-End Developer in Bangalore, Dharmapuri & Tamil Nadu',
     description:
       'Front-End Developer specialising in React.js, Next.js, TypeScript and modern web application development in Bangalore and Dharmapuri, Tamil Nadu.',
-    images: ['/images/praveen-hero.jpg'],
+    images: ['/images/praveen-hero.jpg?v=2'],
   },
   robots: {
     index: true,
@@ -96,7 +97,7 @@ const personJsonLd = {
   '@type': 'Person',
   name: 'Praveen Kumar Selvan',
   url: 'https://praveenkumarselvan.vercel.app/',
-  image: 'https://praveenkumarselvan.vercel.app/images/praveen-hero.jpg',
+  image: 'https://praveenkumarselvan.vercel.app/images/praveen-hero.jpg?v=2',
   jobTitle: 'Front-End Developer',
   worksFor: {
     '@type': 'Organization',
