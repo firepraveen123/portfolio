@@ -451,7 +451,7 @@ export default function SelectedWorksSection() {
           {SLIDES.map((s, i) => (
             <article
               key={s.num}
-              className={`rounded-3xl border border-line bg-cream p-6 sm:p-8 flex flex-col justify-between gap-6 transition-all duration-200 hover:border-verm/60 hover:shadow-lg ${
+              className={`group rounded-3xl border border-line bg-cream p-6 sm:p-8 flex flex-col justify-between gap-6 transition-all duration-300 ease-out hover:-translate-y-1.5 hover:border-verm/70 hover:shadow-xl active:scale-[0.985] active:translate-y-0 cursor-pointer ${
                 i === 0 ? "lg:col-span-2" : ""
               }`}
             >
@@ -460,7 +460,7 @@ export default function SelectedWorksSection() {
                   <span className="mono text-xs font-semibold text-verm">
                     {s.kicker}
                   </span>
-                  <span className="fd text-2xl font-bold text-ink/15">{s.num}</span>
+                  <span className="fd text-2xl font-bold text-ink/15 transition-colors duration-300 group-hover:text-verm/40">{s.num}</span>
                 </div>
 
                 <h3 className="fd font-medium text-2xl sm:text-3xl leading-tight text-ink">
@@ -488,7 +488,7 @@ export default function SelectedWorksSection() {
                     className="btn btn-solid text-xs"
                   >
                     <span>View Project Details</span>
-                    <ArrowRight className="w-3.5 h-3.5" />
+                    <ArrowRight className="w-3.5 h-3.5 transition-transform duration-300 group-hover:translate-x-1" />
                   </Link>
                   {s.tags.slice(0, 4).map((p) => (
                     <span key={p} className="pill text-[10px]">
