@@ -441,7 +441,7 @@ export default function SelectedWorksSection() {
     <section
       id="selected-works"
       ref={sectionRef}
-      className="theme-mocha py-20 md:py-28 overflow-hidden"
+      className="theme-mocha py-14 md:py-16 overflow-hidden"
     >
       <div className="wrap">
         {/* Top Header Row */}

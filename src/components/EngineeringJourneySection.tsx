@@ -97,7 +97,7 @@ export default function EngineeringJourneySection() {
   const [activeExp, setActiveExp] = useState<string>('exp-01');
 
   return (
-    <section id="engineering-journey" className="theme-mocha py-24 sm:py-32 relative overflow-hidden">
+    <section id="engineering-journey" className="theme-mocha py-14 md:py-20 relative overflow-hidden">
       <div className="wrap">
         {/* Section Kicker */}
         <div className="kicker">

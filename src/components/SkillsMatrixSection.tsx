@@ -72,7 +72,7 @@ export default function SkillsMatrixSection() {
   };
 
   return (
-    <section id="skills-matrix" className="theme-aubergine py-24">
+    <section id="skills-matrix" className="theme-aubergine py-14 md:py-16">
       <div className="wrap">
         <div className="kicker">
           <span className="mono text-verm font-semibold">06 // Skills &amp; Proficiencies</span>

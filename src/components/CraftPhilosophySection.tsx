@@ -106,7 +106,7 @@ export default function CraftPhilosophySection() {
   const currentFsmStep = FSM_STEPS.find((s) => s.key === activeFsm) || FSM_STEPS[2];
 
   return (
-    <section id="craft-and-philosophy" className="theme-mocha py-24 sm:py-32 relative overflow-hidden">
+    <section id="craft-and-philosophy" className="theme-mocha py-14 md:py-20 relative overflow-hidden">
       <div className="wrap">
         {/* Section Kicker */}
         <div className="kicker">

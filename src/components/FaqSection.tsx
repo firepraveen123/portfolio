@@ -44,7 +44,7 @@ export default function FaqSection() {
   };
 
   return (
-    <section id="faq" className="theme-mocha py-24">
+    <section id="faq" className="theme-mocha py-14 md:py-16">
       <div className="wrap">
         <div className="grid lg:grid-cols-12 gap-12">
           <div className="lg:col-span-4 lg:sticky lg:top-28 self-start">
