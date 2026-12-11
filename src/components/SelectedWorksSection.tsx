@@ -285,13 +285,13 @@ const SLIDES = [
     themeClass: 's8',
     kicker: 'CASE 08 · FREELANCE CRM & STUDIO OPS',
     title: 'Impressive Tattoo Studioz — Customer Management Software',
-    desc: 'Custom full-stack customer management and studio operations platform built for Impressive Tattoo Studioz to streamline client records, appointment workflows, and artist scheduling.',
+    desc: 'Custom full-stack customer management, WhatsApp campaign, and studio analytics platform built with Next.js and MongoDB for Impressive Tattoo Studioz.',
     features: [
-      { bold: 'Client CRM', text: 'Centralized customer profiles, session history, and consultation tracking.' },
-      { bold: 'Role-Based Access', text: 'Authenticated studio portal for admins and artists.' },
-      { bold: 'Fast Web App', text: 'Responsive Next.js interface deployed on Vercel.' },
+      { bold: 'MongoDB CRM', text: 'Auto-ID client intake with duplicate WhatsApp number blocking and tattoo profile tracking.' },
+      { bold: 'WhatsApp Cloud API', text: 'Automated WhatsApp campaigns, offer management, and 7-day healing check-ins.' },
+      { bold: 'Reports & Analytics', text: 'Live MongoDB registration trends, style interest breakdown, and delivery funnel.' },
     ],
-    tags: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS', 'Vercel'],
+    tags: ['Next.js', 'MongoDB', 'TypeScript', 'WhatsApp API', 'Vercel'],
     mockup: null,
   },
 ];

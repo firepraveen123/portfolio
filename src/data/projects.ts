@@ -1058,6 +1058,8 @@ export const PROJECTS_DATA: Record<string, ProjectDetail> = {
     ],
     techStackDetailed: [
       { label: 'Frontend', value: 'Next.js, React, TypeScript, Tailwind CSS' },
+      { label: 'Database', value: 'MongoDB' },
+      { label: 'Messaging', value: 'WhatsApp Business Cloud API' },
       { label: 'Hosting', value: 'Vercel' },
     ],
     highlightBox: {
@@ -1065,7 +1067,7 @@ export const PROJECTS_DATA: Record<string, ProjectDetail> = {
       metric: 'Production',
       desc: 'impressive-studioz.vercel.app/login — Customer management & studio ops.',
     },
-    tags: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS', 'Vercel'],
+    tags: ['Next.js', 'MongoDB', 'TypeScript', 'WhatsApp API', 'Vercel'],
     bannerHeader: 'IMPRESSIVE TATTOO STUDIOZ',
     bannerSub: 'Customer Management Software',
     bannerType: 'digipod',
