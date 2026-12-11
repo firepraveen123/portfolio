@@ -178,7 +178,7 @@ export default function CraftPhilosophySection() {
                 </p>
 
                 {/* Metric Badges */}
-                <div className="pt-2 grid grid-cols-3 gap-3 sm:gap-4 max-w-lg">
+                <div className="pt-2 grid grid-cols-1 sm:grid-cols-3 gap-3 sm:gap-4 max-w-lg">
                   <div className="p-3.5 rounded-2xl bg-sand/60 dark:bg-paper/40 border border-line">
                     <span className="block mono text-[10px] uppercase text-graphite font-semibold">Jank Target</span>
                     <b className="fd text-xl sm:text-2xl text-verm">0.0ms</b>
@@ -307,7 +307,7 @@ export default function CraftPhilosophySection() {
                 </p>
 
                 {/* Metric Badges */}
-                <div className="pt-2 grid grid-cols-3 gap-3 sm:gap-4 max-w-lg">
+                <div className="pt-2 grid grid-cols-1 sm:grid-cols-3 gap-3 sm:gap-4 max-w-lg">
                   <div className="p-3.5 rounded-2xl bg-sand/60 dark:bg-paper/40 border border-line">
                     <span className="block mono text-[10px] uppercase text-graphite font-semibold">Architecture</span>
                     <b className="fd text-xl sm:text-2xl text-emerald-600 dark:text-emerald-400">Pure FSM</b>
@@ -340,7 +340,7 @@ export default function CraftPhilosophySection() {
                   </div>
 
                   {/* 4 State Node Tabs */}
-                  <div className="grid grid-cols-4 gap-1.5 mb-4" role="tablist" aria-label="FSM State Selector">
+                  <div className="grid grid-cols-2 sm:grid-cols-4 gap-1.5 mb-4" role="tablist" aria-label="FSM State Selector">
                     {FSM_STEPS.map((step) => {
                       const isActive = activeFsm === step.key;
                       return (
@@ -422,7 +422,7 @@ export default function CraftPhilosophySection() {
                 </p>
 
                 {/* Metric Badges */}
-                <div className="pt-2 grid grid-cols-3 gap-3 sm:gap-4 max-w-lg">
+                <div className="pt-2 grid grid-cols-1 sm:grid-cols-3 gap-3 sm:gap-4 max-w-lg">
                   <div className="p-3.5 rounded-2xl bg-sand/60 dark:bg-paper/40 border border-line">
                     <span className="block mono text-[10px] uppercase text-graphite font-semibold">Compliance</span>
                     <b className="fd text-xl sm:text-2xl text-indigo-600 dark:text-indigo-400">WCAG 2.1 AA</b>
