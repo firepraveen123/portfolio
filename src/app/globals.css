@@ -129,6 +129,30 @@ html.dark .theme-mocha {
   color: rgb(var(--ink));
 }
 
+.theme-aubergine {
+  --paper: 221 227 232;
+  --ink: 58 15 52;
+  --graphite: 92 46 86;
+  --cream: 241 244 247;
+  --sand: 205 213 220;
+  --line: 182 191 200;
+  --verm: 234 170 0;
+  --teal: 58 15 52;
+  background: rgb(var(--paper));
+  color: rgb(var(--ink));
+}
+
+html.dark .theme-aubergine {
+  --paper: 58 15 52;
+  --ink: 221 227 232;
+  --graphite: 196 181 194;
+  --cream: 74 22 67;
+  --sand: 90 29 82;
+  --line: 118 45 109;
+  --verm: 234 170 0;
+  --teal: 221 227 232;
+}
+
 html.dark .band-dark {
   --paper: 8 8 6;
 }

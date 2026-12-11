@@ -114,7 +114,7 @@ export default function MarketingSitesSection() {
     <section
       id="marketing-sites"
       ref={sectionRef}
-      className="py-24 bg-sand/70 border-y border-line"
+      className="theme-aubergine py-24 border-y border-line"
     >
       <div className="wrap">
         <div className="kicker">
