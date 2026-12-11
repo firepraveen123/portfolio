@@ -135,6 +135,10 @@ export default function HeroSection() {
               </span>
             </h1>
 
+            <h2 className="text-sm sm:text-base font-medium text-ink/90 tracking-tight rv in">
+              Full Stack Developer in Bangalore and Dharmapuri, Tamil Nadu
+            </h2>
+
             <p className="text-base sm:text-lg text-graphite max-w-2xl leading-relaxed rv in">
               Full Stack Developer with 4+ years of experience building modern,
               responsive, and scalable web applications using React.js, Next.js,

@@ -34,9 +34,12 @@ export const viewport: Viewport = {
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://praveenkumarselvan.vercel.app'),
-  title: 'Praveen Kumar Selvan | Full Stack Developer in Bangalore, Dharmapuri & Tamil Nadu',
+  title: {
+    default: 'Full Stack Developer in Bangalore & Dharmapuri | Praveen Kumar Selvan',
+    template: '%s | Praveen Kumar Selvan',
+  },
   description:
-    'Praveen Kumar Selvan is a Full Stack Developer specialising in React.js, Next.js, Node.js and modern web application development. Explore projects, technical skills and development experience in Bangalore and Dharmapuri, Tamil Nadu.',
+    "Explore Praveen Kumar Selvan's portfolio. Full Stack Developer with 4+ years of experience in React.js, Next.js, Node.js and modern web application development. View projects, technical skills and professional experience.",
   keywords: [
     'Praveen Kumar Selvan',
     'Praveen Kumar Selvan Developer',
@@ -52,14 +55,14 @@ export const metadata: Metadata = {
     'Next.js Developer Tamil Nadu',
   ],
   alternates: {
-    canonical: 'https://praveenkumarselvan.vercel.app/',
+    canonical: '/',
   },
   openGraph: {
-    title: 'Praveen Kumar Selvan | Full Stack Developer in Bangalore, Dharmapuri & Tamil Nadu',
+    title: 'Praveen Kumar Selvan | Full Stack Developer',
     description:
-      'Praveen Kumar Selvan is a Full Stack Developer specialising in React.js, Next.js, Node.js and modern web application development. Explore projects, technical skills and development experience in Bangalore and Dharmapuri, Tamil Nadu.',
-    url: 'https://praveenkumarselvan.vercel.app/',
-    siteName: 'Praveen Kumar Selvan Portfolio',
+      'Full Stack Developer specialising in React.js, Next.js and Node.js. Explore projects and professional experience.',
+    url: '/',
+    siteName: 'Praveen Kumar Selvan',
     locale: 'en_IN',
     type: 'website',
   },
