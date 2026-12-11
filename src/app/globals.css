@@ -70,14 +70,14 @@ html.dark {
 
 /* Section-specific Palettes */
 .theme-emerald {
-  --paper: 255 255 255;
-  --ink: 10 61 46;
-  --graphite: 59 110 92;
-  --cream: 244 249 247;
-  --sand: 230 242 238;
-  --line: 200 223 215;
+  --paper: 10 46 35;
+  --ink: 255 255 255;
+  --graphite: 184 212 202;
+  --cream: 15 61 47;
+  --sand: 20 77 59;
+  --line: 30 102 79;
   --verm: 242 140 40;
-  --teal: 15 92 69;
+  --teal: 52 211 153;
   background: rgb(var(--paper));
   color: rgb(var(--ink));
 }
