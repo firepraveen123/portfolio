@@ -49,8 +49,10 @@ export default function SmoothScroll() {
 
     document.addEventListener('click', handleAnchorClick);
 
-    // Scroll-reveal observer for .rv elements (animates on scroll down & scroll up)
-    const rvElements = Array.from(document.querySelectorAll<HTMLElement>('.rv'));
+    // Scroll-reveal observer for .rv elements and all sections (animates on scroll down & scroll up)
+    const rvElements = Array.from(
+      document.querySelectorAll<HTMLElement>('.rv, main > section:not(#hero)')
+    );
     const observer = new IntersectionObserver(
       (entries) => {
         entries.forEach((entry) => {
@@ -61,7 +63,7 @@ export default function SmoothScroll() {
           }
         });
       },
-      { threshold: 0.08, rootMargin: '0px 0px -30px 0px' }
+      { threshold: 0.05, rootMargin: '0px 0px -20px 0px' }
     );
     rvElements.forEach((el) => observer.observe(el));
 
