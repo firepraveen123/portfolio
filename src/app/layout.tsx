@@ -33,9 +33,42 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  title: 'Praveen Kumar S. — Senior Frontend Engineer & Web Architect',
+  metadataBase: new URL('https://praveenkumarselvan.vercel.app'),
+  title: 'Praveen Kumar Selvan | Full Stack Developer in Bangalore, Dharmapuri & Tamil Nadu',
   description:
-    'Senior Frontend Engineer & Web Architect portfolio. Systems engineered for precision, speed, and human scale.',
+    'Praveen Kumar Selvan is a Full Stack Developer specialising in React.js, Next.js, Node.js and modern web application development. Explore projects, technical skills and development experience in Bangalore and Dharmapuri, Tamil Nadu.',
+  keywords: [
+    'Praveen Kumar Selvan',
+    'Praveen Kumar Selvan Developer',
+    'Full Stack Developer in Dharmapuri',
+    'Web Developer in Marandahalli',
+    'Full Stack Developer in Bangalore',
+    'React Developer in Tamil Nadu',
+    'Next.js Developer in Bangalore',
+    'Full Stack Developer',
+    'Web Developer Dharmapuri',
+    'Web Developer Marandahalli',
+    'React Developer Bangalore',
+    'Next.js Developer Tamil Nadu',
+  ],
+  alternates: {
+    canonical: 'https://praveenkumarselvan.vercel.app/',
+  },
+  openGraph: {
+    title: 'Praveen Kumar Selvan | Full Stack Developer in Bangalore, Dharmapuri & Tamil Nadu',
+    description:
+      'Praveen Kumar Selvan is a Full Stack Developer specialising in React.js, Next.js, Node.js and modern web application development. Explore projects, technical skills and development experience in Bangalore and Dharmapuri, Tamil Nadu.',
+    url: 'https://praveenkumarselvan.vercel.app/',
+    siteName: 'Praveen Kumar Selvan Portfolio',
+    locale: 'en_IN',
+    type: 'website',
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Praveen Kumar Selvan | Full Stack Developer in Bangalore, Dharmapuri & Tamil Nadu',
+    description:
+      'Full Stack Developer specialising in React.js, Next.js, Node.js and modern web application development in Bangalore and Dharmapuri, Tamil Nadu.',
+  },
   icons: {
     icon: [
       { url: '/favicon.ico', sizes: 'any' },
@@ -43,6 +76,38 @@ export const metadata: Metadata = {
     ],
     apple: [{ url: '/icon.svg', type: 'image/svg+xml' }],
   },
+};
+
+const personJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Person',
+  name: 'Praveen Kumar Selvan',
+  url: 'https://praveenkumarselvan.vercel.app/',
+  jobTitle: 'Full Stack Developer',
+  worksFor: {
+    '@type': 'Organization',
+    name: 'Nextbrain Technologies Pvt Ltd',
+  },
+  address: {
+    '@type': 'PostalAddress',
+    addressLocality: 'Bengaluru',
+    addressRegion: 'Karnataka',
+    addressCountry: 'IN',
+  },
+  areaServed: [
+    { '@type': 'City', name: 'Bengaluru' },
+    { '@type': 'City', name: 'Dharmapuri' },
+    { '@type': 'Place', name: 'Marandahalli' },
+    { '@type': 'State', name: 'Tamil Nadu' },
+  ],
+  knowsAbout: [
+    'React.js',
+    'Next.js',
+    'Node.js',
+    'TypeScript',
+    'JavaScript',
+    'Full Stack Web Development',
+  ],
 };
 
 export default function RootLayout({
@@ -53,6 +118,10 @@ export default function RootLayout({
   return (
     <html lang="en" className={`${inter.variable} ${fraunces.variable} ${jetbrainsMono.variable}`}>
       <body className="antialiased selection:bg-verm selection:text-paper">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(personJsonLd) }}
+        />
         <a
           href="#main-content"
           className="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[100] focus:px-4 focus:py-2 focus:bg-verm focus:text-white focus:rounded-full focus:shadow-lg focus:outline-none mono text-xs uppercase"
