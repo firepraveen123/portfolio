@@ -133,7 +133,7 @@ export default function MarketingSitesSection() {
 
         <div className="grid lg:grid-cols-12 gap-10" id="sites">
           {/* Tab Selector */}
-          <div className="lg:col-span-4 border-t border-line self-start">
+          <div className="lg:col-span-4 border-t border-line self-start" role="tablist" aria-label="Marketing Websites">
             {SITES.map((site, index) => {
               const isOn = activeTab === index;
               return (

@@ -677,7 +677,7 @@ export default function TechStackSection() {
 
           <div className="p-4 sm:p-7 md:p-9">
             {/* Subsystem Switcher Bar */}
-            <div className="flex flex-col sm:flex-row items-stretch gap-2.5 p-1.5 rounded-xl bg-white/[0.04] border border-white/10 mb-8">
+            <div className="flex flex-col sm:flex-row items-stretch gap-2.5 p-1.5 rounded-xl bg-white/[0.04] border border-white/10 mb-8" role="tablist" aria-label="Tech Stack Categories">
               {TABS.map((tab) => {
                 const isOn = selectedTab === tab.id;
                 return (
