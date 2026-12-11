@@ -380,7 +380,7 @@ body {
 }
 
 @media (max-width: 767px) {
-  .marq {
+  #tech-and-stack .marq {
     animation: none !important;
   }
 }
