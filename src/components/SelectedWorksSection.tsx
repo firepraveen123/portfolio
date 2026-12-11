@@ -428,7 +428,7 @@ export default function SelectedWorksSection() {
       ref={sectionRef}
       onTouchStart={handleTouchStart}
       onTouchEnd={handleTouchEnd}
-      className="min-h-screen py-10 md:py-16 flex flex-col justify-between overflow-hidden"
+      className="theme-mocha min-h-screen py-10 md:py-16 flex flex-col justify-between overflow-hidden"
     >
       <div className="w-full flex flex-col justify-between h-full wrap">
         {/* Top Header Row */}
