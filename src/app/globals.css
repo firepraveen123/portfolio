@@ -100,7 +100,7 @@ html.dark .theme-emerald {
   --cream: 255 251 242;
   --sand: 244 217 160;
   --line: 223 201 164;
-  --verm: 200 121 44;
+  --verm: 158 86 20;
   --teal: 91 70 50;
   background: rgb(var(--paper));
   color: rgb(var(--ink));
@@ -113,7 +113,7 @@ html.dark .theme-mocha {
   --cream: 43 33 23;
   --sand: 58 45 32;
   --line: 91 70 50;
-  --verm: 200 121 44;
+  --verm: 158 86 20;
   --teal: 244 217 160;
 }
 
@@ -137,7 +137,7 @@ html.dark .theme-mocha {
   --cream: 241 244 247;
   --sand: 205 213 220;
   --line: 182 191 200;
-  --verm: 234 170 0;
+  --verm: 154 91 0;
   --teal: 58 15 52;
   background: rgb(var(--paper));
   color: rgb(var(--ink));
@@ -150,7 +150,7 @@ html.dark .theme-aubergine {
   --cream: 74 22 67;
   --sand: 90 29 82;
   --line: 118 45 109;
-  --verm: 234 170 0;
+  --verm: 154 91 0;
   --teal: 221 227 232;
 }
 
@@ -161,7 +161,7 @@ html.dark .theme-mocha {
   --cream: 43 33 23;
   --sand: 58 45 32;
   --line: 91 70 50;
-  --verm: 200 121 44;
+  --verm: 158 86 20;
   --teal: 244 217 160;
 }
 
@@ -185,7 +185,7 @@ html.dark .theme-mocha {
   --cream: 241 244 247;
   --sand: 205 213 220;
   --line: 182 191 200;
-  --verm: 234 170 0;
+  --verm: 154 91 0;
   --teal: 58 15 52;
   background: rgb(var(--paper));
   color: rgb(var(--ink));
@@ -198,7 +198,7 @@ html.dark .theme-aubergine {
   --cream: 74 22 67;
   --sand: 90 29 82;
   --line: 118 45 109;
-  --verm: 234 170 0;
+  --verm: 154 91 0;
   --teal: 221 227 232;
 }
 
