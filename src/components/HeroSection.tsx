@@ -130,11 +130,11 @@ export default function HeroSection() {
             </div>
 
             <h1 className="fd font-medium leading-[1.15] tracking-[-0.03em] rv in text-ink">
-              <span className="block text-[clamp(1.5rem,4vw,3.5rem)] sm:whitespace-nowrap">
+              <span className="block text-[clamp(1.6rem,3.2vw,3.25rem)]">
                 Hey, I’m Praveen Kumar Selvan.
               </span>
-              <span className="block min-h-[1.35em] text-[clamp(1.35rem,3.4vw,3rem)] sm:whitespace-nowrap overflow-hidden">
-                <em className="italic font-normal text-verm sm:whitespace-nowrap" id="type">
+              <span className="block min-h-[1.35em] text-[clamp(1.35rem,2.8vw,2.75rem)] overflow-hidden">
+                <em className="italic font-normal text-verm" id="type">
                   {typedText}
                 </em>
                 <span className="caret" />
@@ -207,7 +207,7 @@ export default function HeroSection() {
 
           {/* Right Column: Unique Interactive Developer ID Console & Portrait */}
           <div className="lg:col-span-5 xl:col-span-6 flex justify-center lg:justify-end rv in">
-            <div className="relative w-full max-w-[520px] sm:max-w-[580px] lg:max-w-[620px] xl:max-w-[660px] group">
+            <div className="relative w-full max-w-[440px] sm:max-w-[480px] lg:max-w-full group">
               {/* Unique Developer Hardware Console Frame */}
               <div className="relative rounded-[2.2rem] sm:rounded-[2.5rem] bg-transparent overflow-hidden transition-all duration-300">
                 {/* Photo Viewport: Focused on Praveen's Face with Zero Obstruction */}
