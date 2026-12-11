@@ -31,7 +31,6 @@
 
 html {
   scroll-behavior: smooth;
-  overflow-x: hidden;
 }
 
 html.dark {
@@ -211,7 +210,7 @@ body {
   background: rgb(var(--paper));
   color: rgb(var(--ink));
   overscroll-behavior: none;
-  overflow-x: hidden;
+  overflow-x: clip;
   transition: background 0.4s, color 0.4s;
 }
 
