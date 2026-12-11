@@ -69,6 +69,13 @@ export const metadata: Metadata = {
     description:
       'Full Stack Developer specialising in React.js, Next.js, Node.js and modern web application development in Bangalore and Dharmapuri, Tamil Nadu.',
   },
+  robots: {
+    index: true,
+    follow: true,
+  },
+  verification: {
+    google: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION || '',
+  },
   icons: {
     icon: [
       { url: '/favicon.ico', sizes: 'any' },
@@ -101,12 +108,14 @@ const personJsonLd = {
     { '@type': 'State', name: 'Tamil Nadu' },
   ],
   knowsAbout: [
+    'Full Stack Development',
     'React.js',
     'Next.js',
     'Node.js',
     'TypeScript',
     'JavaScript',
-    'Full Stack Web Development',
+    'Strapi',
+    'REST APIs',
   ],
 };
 
@@ -120,7 +129,9 @@ export default function RootLayout({
       <body className="antialiased selection:bg-verm selection:text-paper">
         <script
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(personJsonLd) }}
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(personJsonLd).replace(/</g, '\\u003c'),
+          }}
         />
         <a
           href="#main-content"

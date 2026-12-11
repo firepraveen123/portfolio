@@ -108,7 +108,7 @@ export default function HeroSection() {
             </span>
           </div>
           <span className="mono text-xs sm:text-sm text-graphite">
-            Bengaluru, IN · 12.9716° N, 77.5946° E
+            Bangalore, KA · Dharmapuri, TN
           </span>
         </div>
 
@@ -119,13 +119,13 @@ export default function HeroSection() {
             <div className="flex items-center gap-2">
               <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs mono font-semibold bg-verm/10 text-verm border border-verm/20">
                 <Code2 className="w-3.5 h-3.5" />
-                FRONT-END DEVELOPER &amp; WEB ARCHITECT
+                FULL STACK DEVELOPER · REACT.JS · NEXT.JS · NODE.JS
               </span>
             </div>
 
             <h1 className="fd font-medium leading-[1.15] tracking-[-0.03em] rv in text-ink">
               <span className="block text-[clamp(1.9rem,4vw,3.5rem)] whitespace-nowrap">
-                Hey, I’m Praveen Kumar S.
+                Hey, I’m Praveen Kumar Selvan.
               </span>
               <span className="block h-[1.35em] text-[clamp(1.6rem,3.4vw,3rem)] whitespace-nowrap overflow-hidden">
                 <em className="italic font-normal text-verm whitespace-nowrap" id="type">
@@ -136,10 +136,10 @@ export default function HeroSection() {
             </h1>
 
             <p className="text-base sm:text-lg text-graphite max-w-2xl leading-relaxed rv in">
-              Front-End Developer with 4+ years of obsessive focus on browser
-              performance, design engineering, and modern React/Next.js systems. Based in
-              Bengaluru, turning complex distributed data flows into fluid,
-              human-feeling web applications.
+              Full Stack Developer with 4+ years of experience building modern,
+              responsive, and scalable web applications using React.js, Next.js,
+              Node.js, TypeScript, and REST APIs. Working across Bangalore,
+              Karnataka and Dharmapuri, Tamil Nadu.
             </p>
 
             {/* Floating Tech Chips */}
@@ -224,7 +224,7 @@ export default function HeroSection() {
                 <div className="relative w-full aspect-[4/3.8] overflow-hidden bg-black">
                   <img
                     src="/images/praveen-hero.jpg"
-                    alt="Praveen Kumar S. — Front-End Developer"
+                    alt="Praveen Kumar Selvan — Full Stack Developer"
                     className="w-full h-full object-cover object-center transition-transform duration-700 ease-out group-hover:scale-105"
                   />
 
