@@ -210,23 +210,6 @@ export default function HeroSection() {
             <div className="relative w-full max-w-[520px] sm:max-w-[580px] lg:max-w-[620px] xl:max-w-[660px] group">
               {/* Unique Developer Hardware Console Frame */}
               <div className="relative rounded-[2.2rem] sm:rounded-[2.5rem] bg-transparent overflow-hidden transition-all duration-300">
-                {/* Console Top Window Header */}
-                <div className="flex items-center justify-between px-4 sm:px-5 py-3 border-b border-line/40 bg-transparent">
-                  <div className="flex items-center gap-1.5">
-                    <span className="w-2.5 h-2.5 rounded-full bg-verm/80" />
-                    <span className="w-2.5 h-2.5 rounded-full bg-yellow-400/80" />
-                    <span className="w-2.5 h-2.5 rounded-full bg-emerald-400/80" />
-                  </div>
-                  <div className="mono text-[10px] text-graphite font-semibold flex items-center gap-1.5">
-                    <Terminal className="w-3 h-3 text-verm" />
-                    <span>pks@workstation ~</span>
-                  </div>
-                  <span className="mono text-[10px] text-emerald-600 font-bold flex items-center gap-1">
-                    <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse" />
-                    60 FPS
-                  </span>
-                </div>
-
                 {/* Photo Viewport: Focused on Praveen's Face with Zero Obstruction */}
                 <div className="relative w-full aspect-[4/3.8] overflow-hidden bg-black">
                   <img
@@ -243,14 +226,6 @@ export default function HeroSection() {
 
                   {/* Subtle Gradient vignette on photo */}
                   <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/10 to-transparent pointer-events-none" />
-
-                  {/* Top Status Pill: 100% Above Head */}
-                  <div className="absolute top-3 inset-x-0 flex justify-center z-10 pointer-events-none">
-                    <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-[10px] mono font-semibold bg-black/60 backdrop-blur-md text-white/95 border border-white/20 shadow-md">
-                      <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" />
-                      Bengaluru, Karnataka · Open To Work
-                    </span>
-                  </div>
                 </div>
 
                 {/* Interactive Console Telemetry Deck (Cleanly Positioned Beneath the Photo) */}
