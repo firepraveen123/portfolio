@@ -129,7 +129,7 @@ export default function HeroSection() {
               </span>
             </div>
 
-            <h1 className="fd font-medium leading-[1.15] tracking-[-0.03em] rv in text-ink">
+            <h1 className="fd font-medium leading-[1.15] tracking-[-0.03em] text-ink">
               <span className="block text-[clamp(1.6rem,3.2vw,3.25rem)]">
                 Hey, I’m Praveen Kumar Selvan.
               </span>
@@ -145,7 +145,7 @@ export default function HeroSection() {
               Front-End Developer in Bangalore and Dharmapuri, Tamil Nadu
             </h2>
 
-            <p className="text-base sm:text-lg text-graphite max-w-2xl leading-relaxed rv in">
+            <p className="text-base sm:text-lg text-graphite max-w-2xl leading-relaxed">
               Front-End Developer with 4+ years of experience building modern,
               responsive, and scalable web applications using React.js, Next.js,
               TypeScript, and REST APIs. Working across Bangalore, Karnataka and
@@ -215,6 +215,8 @@ export default function HeroSection() {
                   <img
                     src="/images/praveen-hero.jpg"
                     alt="Praveen Kumar Selvan — Front-End Developer"
+                    fetchPriority="high"
+                    decoding="async"
                     className="w-full h-full object-cover object-center transition-transform duration-700 ease-out group-hover:scale-105"
                   />
 
