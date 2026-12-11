@@ -379,6 +379,12 @@ body {
   animation: marq var(--t, 32s) linear infinite;
 }
 
+@media (max-width: 767px) {
+  .marq {
+    animation: none !important;
+  }
+}
+
 .marq.rev {
   animation-direction: reverse;
 }

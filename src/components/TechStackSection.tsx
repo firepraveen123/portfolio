@@ -1,6 +1,7 @@
 'use client';
 
-import { useState } from 'react';
+import { useState, useRef } from 'react';
+import { ChevronLeft, ChevronRight } from 'lucide-react';
 import {
   Terminal,
   CheckCircle2,
@@ -400,6 +401,16 @@ const TABS: SubsystemTab[] = [
 
 export default function TechStackSection() {
   const [selectedTab, setSelectedTab] = useState(0);
+  const track1Ref = useRef<HTMLDivElement>(null);
+  const track2Ref = useRef<HTMLDivElement>(null);
+
+  const scrollTrack = (ref: React.RefObject<HTMLDivElement | null>, dir: 'left' | 'right') => {
+    if (!ref.current) return;
+    ref.current.scrollBy({
+      left: dir === 'left' ? -300 : 300,
+      behavior: 'smooth',
+    });
+  };
 
   return (
     <section id="tech-and-stack" className="theme-mocha py-14 md:py-16 border-y border-line overflow-hidden">
@@ -421,17 +432,35 @@ export default function TechStackSection() {
         {/* Subtle Vignettes for smooth edge fade */}
 
         {/* Rail 01 Header Telemetry */}
-        <div className="wrap mb-6 sm:mb-8 flex items-center justify-between text-xs mono text-graphite/70">
+        <div className="wrap mb-6 sm:mb-8 flex items-center justify-between gap-3 text-xs mono text-graphite/70">
           <div className="flex items-center gap-2">
             <span className="inline-block w-2 h-2 rounded-full bg-verm animate-pulse" />
             <span className="font-semibold text-ink uppercase tracking-wider text-[11px] sm:text-xs">
               Track 01 // Client Systems &amp; Component Runtimes
             </span>
           </div>
+          <div className="flex md:hidden items-center gap-1.5 shrink-0">
+            <button
+              type="button"
+              onClick={() => scrollTrack(track1Ref, 'left')}
+              aria-label="Scroll Track 01 left"
+              className="w-8 h-8 rounded-full border border-line bg-paper flex items-center justify-center text-ink hover:border-verm transition cursor-pointer"
+            >
+              <ChevronLeft className="w-4 h-4" />
+            </button>
+            <button
+              type="button"
+              onClick={() => scrollTrack(track1Ref, 'right')}
+              aria-label="Scroll Track 01 right"
+              className="w-8 h-8 rounded-full border border-line bg-paper flex items-center justify-center text-ink hover:border-verm transition cursor-pointer"
+            >
+              <ChevronRight className="w-4 h-4" />
+            </button>
+          </div>
         </div>
 
         {/* Track 1: Client Runtimes (Leftwards) */}
-        <div className="marq-wrap py-4 mb-14 sm:mb-20">
+        <div ref={track1Ref} className="marq-wrap py-4 mb-14 sm:mb-20 overflow-x-auto md:overflow-hidden scroll-smooth">
           <div className="marq" style={{ '--t': '38s' } as React.CSSProperties}>
             <div className="flex gap-6 sm:gap-7 pr-6 sm:pr-7 shrink-0">
               {TRACK_CLIENT.map((tech, idx) => (
@@ -531,17 +560,35 @@ export default function TechStackSection() {
         </div>
 
         {/* Rail 02 Header Telemetry */}
-        <div className="wrap mb-6 sm:mb-8 flex items-center justify-between text-xs mono text-graphite/70">
+        <div className="wrap mb-6 sm:mb-8 flex items-center justify-between gap-3 text-xs mono text-graphite/70">
           <div className="flex items-center gap-2">
             <span className="inline-block w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
             <span className="font-semibold text-ink uppercase tracking-wider text-[11px] sm:text-xs">
               Track 02 // Cloud Infrastructure, Protocols &amp; Native Mobile
             </span>
           </div>
+          <div className="flex md:hidden items-center gap-1.5 shrink-0">
+            <button
+              type="button"
+              onClick={() => scrollTrack(track2Ref, 'left')}
+              aria-label="Scroll Track 02 left"
+              className="w-8 h-8 rounded-full border border-line bg-paper flex items-center justify-center text-ink hover:border-verm transition cursor-pointer"
+            >
+              <ChevronLeft className="w-4 h-4" />
+            </button>
+            <button
+              type="button"
+              onClick={() => scrollTrack(track2Ref, 'right')}
+              aria-label="Scroll Track 02 right"
+              className="w-8 h-8 rounded-full border border-line bg-paper flex items-center justify-center text-ink hover:border-verm transition cursor-pointer"
+            >
+              <ChevronRight className="w-4 h-4" />
+            </button>
+          </div>
         </div>
 
         {/* Track 2: Infra & Systems (Rightwards / Reverse direction, Dark Obsidian Cards) */}
-        <div className="marq-wrap py-4">
+        <div ref={track2Ref} className="marq-wrap py-4 overflow-x-auto md:overflow-hidden scroll-smooth">
           <div className="marq rev" style={{ '--t': '42s' } as React.CSSProperties}>
             <div className="flex gap-6 sm:gap-7 pr-6 sm:pr-7 shrink-0">
               {TRACK_INFRA.map((tech, idx) => (
