@@ -441,7 +441,7 @@ export default function SelectedWorksSection() {
     <section
       id="selected-works"
       ref={sectionRef}
-      className="theme-mocha py-20 md:py-28 overflow-hidden"
+      className="theme-mocha py-14 md:py-16 overflow-hidden"
     >
       <div className="wrap">
         {/* Top Header Row */}
@@ -475,7 +475,7 @@ export default function SelectedWorksSection() {
                   <span className="mono text-xs font-semibold text-verm">
                     {s.kicker}
                   </span>
-                  <span className="fd text-2xl font-bold text-ink/15 transition-colors duration-300 group-hover:text-verm/40">{s.num}</span>
+                  <span className="fd text-2xl font-bold text-ink/60 transition-colors duration-300 group-hover:text-verm">{s.num}</span>
                 </div>
 
                 <h3 className="fd font-medium text-2xl sm:text-3xl leading-tight text-ink">

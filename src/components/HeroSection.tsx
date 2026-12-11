@@ -125,16 +125,16 @@ export default function HeroSection() {
             <div className="flex items-center gap-2">
               <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs mono font-semibold bg-verm/10 text-verm border border-verm/20">
                 <Code2 className="w-3.5 h-3.5" />
-                FULL STACK DEVELOPER · REACT.JS · NEXT.JS · NODE.JS
+                FRONT-END DEVELOPER · REACT.JS · NEXT.JS · TYPESCRIPT
               </span>
             </div>
 
             <h1 className="fd font-medium leading-[1.15] tracking-[-0.03em] rv in text-ink">
-              <span className="block text-[clamp(1.9rem,4vw,3.5rem)] whitespace-nowrap">
+              <span className="block text-[clamp(1.6rem,3.2vw,3.25rem)]">
                 Hey, I’m Praveen Kumar Selvan.
               </span>
-              <span className="block h-[1.35em] text-[clamp(1.6rem,3.4vw,3rem)] whitespace-nowrap overflow-hidden">
-                <em className="italic font-normal text-verm whitespace-nowrap" id="type">
+              <span className="block min-h-[1.35em] text-[clamp(1.35rem,2.8vw,2.75rem)] overflow-hidden">
+                <em className="italic font-normal text-verm" id="type">
                   {typedText}
                 </em>
                 <span className="caret" />
@@ -142,14 +142,14 @@ export default function HeroSection() {
             </h1>
 
             <h2 className="text-sm sm:text-base font-medium text-ink/90 tracking-tight rv in">
-              Full Stack Developer in Bangalore and Dharmapuri, Tamil Nadu
+              Front-End Developer in Bangalore and Dharmapuri, Tamil Nadu
             </h2>
 
             <p className="text-base sm:text-lg text-graphite max-w-2xl leading-relaxed rv in">
-              Full Stack Developer with 4+ years of experience building modern,
+              Front-End Developer with 4+ years of experience building modern,
               responsive, and scalable web applications using React.js, Next.js,
-              Node.js, TypeScript, and REST APIs. Working across Bangalore,
-              Karnataka and Dharmapuri, Tamil Nadu.
+              TypeScript, and REST APIs. Working across Bangalore, Karnataka and
+              Dharmapuri, Tamil Nadu.
             </p>
 
             {/* Floating Tech Chips */}
@@ -207,14 +207,14 @@ export default function HeroSection() {
 
           {/* Right Column: Unique Interactive Developer ID Console & Portrait */}
           <div className="lg:col-span-5 xl:col-span-6 flex justify-center lg:justify-end rv in">
-            <div className="relative w-full max-w-[520px] sm:max-w-[580px] lg:max-w-[620px] xl:max-w-[660px] group">
+            <div className="relative w-full max-w-[400px] sm:max-w-[440px] lg:max-w-[480px] group">
               {/* Unique Developer Hardware Console Frame */}
               <div className="relative rounded-[2.2rem] sm:rounded-[2.5rem] bg-transparent overflow-hidden transition-all duration-300">
                 {/* Photo Viewport: Focused on Praveen's Face with Zero Obstruction */}
-                <div className="relative w-full aspect-[4/3.8] overflow-hidden bg-black">
+                <div className="relative w-full aspect-[4/3.5] overflow-hidden bg-black">
                   <img
                     src="/images/praveen-hero.jpg"
-                    alt="Praveen Kumar Selvan — Full Stack Developer"
+                    alt="Praveen Kumar Selvan — Front-End Developer"
                     className="w-full h-full object-cover object-center transition-transform duration-700 ease-out group-hover:scale-105"
                   />
 
@@ -329,7 +329,7 @@ export default function HeroSection() {
 
       {/* Marquee Ticker */}
       <div className="border-y border-line py-4 bg-sand/60 marq-wrap overflow-hidden">
-        <div className="marq mono text-black dark:text-white font-semibold" style={{ '--t': '40s' } as React.CSSProperties}>
+        <div className="marq mono text-white font-semibold" style={{ '--t': '40s' } as React.CSSProperties}>
           <div className="flex gap-10 pr-10 shrink-0">
             {MARQUEE_TECH.map((item, i) => (
               <span key={`m1-${i}`} className="inline-flex items-center gap-10">

@@ -7,7 +7,6 @@ const NAV_ITEMS = [
   { label: 'Impact', href: '#impact' },
   { label: 'Works', href: '#selected-works' },
   { label: 'Sites', href: '#marketing-sites' },
-  { label: 'Craft', href: '#craft-and-philosophy' },
   { label: 'Toolkit', href: '#tech-and-stack' },
   { label: 'Journey', href: '#engineering-journey' },
   { label: 'Skills', href: '#skills-matrix' },
@@ -70,7 +69,7 @@ export default function Header() {
             className="fd text-2xl font-semibold hover:text-verm transition-colors tracking-tight"
             onClick={() => setMobileMenuOpen(false)}
           >
-            PKS
+            Praveen
           </a>
           <div className="hidden sm:flex items-center gap-2 pl-4 border-l border-line">
             <span className="w-1.5 h-1.5 rounded-full bg-ok animate-pulse" />
@@ -100,7 +99,7 @@ export default function Header() {
             id="theme"
             onClick={toggleTheme}
             aria-label="Toggle dark mode"
-            className="w-13 sm:w-14 h-7 p-1 rounded-full border border-line bg-sand flex items-center transition-all cursor-pointer"
+            className="w-14 shrink-0 h-7 p-1 rounded-full border border-line bg-sand flex items-center transition-all cursor-pointer"
           >
             <span
               id="knob"

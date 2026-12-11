@@ -31,6 +31,7 @@
 
 html {
   scroll-behavior: smooth;
+  overflow-x: hidden;
 }
 
 html.dark {
@@ -69,14 +70,14 @@ html.dark {
 
 /* Section-specific Palettes */
 .theme-emerald {
-  --paper: 255 255 255;
-  --ink: 10 61 46;
-  --graphite: 59 110 92;
-  --cream: 244 249 247;
-  --sand: 230 242 238;
-  --line: 200 223 215;
+  --paper: 10 46 35;
+  --ink: 255 255 255;
+  --graphite: 184 212 202;
+  --cream: 15 61 47;
+  --sand: 20 77 59;
+  --line: 30 102 79;
   --verm: 242 140 40;
-  --teal: 15 92 69;
+  --teal: 52 211 153;
   background: rgb(var(--paper));
   color: rgb(var(--ink));
 }
@@ -99,7 +100,7 @@ html.dark .theme-emerald {
   --cream: 255 251 242;
   --sand: 244 217 160;
   --line: 223 201 164;
-  --verm: 200 121 44;
+  --verm: 158 86 20;
   --teal: 91 70 50;
   background: rgb(var(--paper));
   color: rgb(var(--ink));
@@ -112,7 +113,7 @@ html.dark .theme-mocha {
   --cream: 43 33 23;
   --sand: 58 45 32;
   --line: 91 70 50;
-  --verm: 200 121 44;
+  --verm: 158 86 20;
   --teal: 244 217 160;
 }
 
@@ -136,7 +137,7 @@ html.dark .theme-mocha {
   --cream: 241 244 247;
   --sand: 205 213 220;
   --line: 182 191 200;
-  --verm: 234 170 0;
+  --verm: 154 91 0;
   --teal: 58 15 52;
   background: rgb(var(--paper));
   color: rgb(var(--ink));
@@ -149,7 +150,55 @@ html.dark .theme-aubergine {
   --cream: 74 22 67;
   --sand: 90 29 82;
   --line: 118 45 109;
-  --verm: 234 170 0;
+  --verm: 154 91 0;
+  --teal: 221 227 232;
+}
+
+html.dark .theme-mocha {
+  --paper: 30 23 16;
+  --ink: 244 217 160;
+  --graphite: 212 188 145;
+  --cream: 43 33 23;
+  --sand: 58 45 32;
+  --line: 91 70 50;
+  --verm: 158 86 20;
+  --teal: 244 217 160;
+}
+
+.theme-neon {
+  --paper: 0 0 0;
+  --ink: 255 255 255;
+  --graphite: 163 177 198;
+  --cream: 14 14 18;
+  --sand: 24 24 32;
+  --line: 42 42 54;
+  --verm: 252 29 149;
+  --teal: 0 163 254;
+  background: rgb(var(--paper));
+  color: rgb(var(--ink));
+}
+
+.theme-aubergine {
+  --paper: 221 227 232;
+  --ink: 58 15 52;
+  --graphite: 92 46 86;
+  --cream: 241 244 247;
+  --sand: 205 213 220;
+  --line: 182 191 200;
+  --verm: 154 91 0;
+  --teal: 58 15 52;
+  background: rgb(var(--paper));
+  color: rgb(var(--ink));
+}
+
+html.dark .theme-aubergine {
+  --paper: 58 15 52;
+  --ink: 221 227 232;
+  --graphite: 196 181 194;
+  --cream: 74 22 67;
+  --sand: 90 29 82;
+  --line: 118 45 109;
+  --verm: 154 91 0;
   --teal: 221 227 232;
 }
 
@@ -162,6 +211,7 @@ body {
   background: rgb(var(--paper));
   color: rgb(var(--ink));
   overscroll-behavior: none;
+  overflow-x: hidden;
   transition: background 0.4s, color 0.4s;
 }
 
@@ -306,6 +356,17 @@ body {
   transition-delay: var(--d, 0s);
 }
 
+main > section:not(#hero) {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 0.75s cubic-bezier(0.2, 0.7, 0.2, 1), transform 0.75s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+main > section:not(#hero).in {
+  opacity: 1;
+  transform: none;
+}
+
 .rv-l {
   transform: translateX(-60px);
 }
@@ -327,6 +388,12 @@ body {
   display: flex;
   width: max-content;
   animation: marq var(--t, 32s) linear infinite;
+}
+
+@media (max-width: 767px) {
+  #tech-and-stack .marq {
+    animation: none !important;
+  }
 }
 
 .marq.rev {
