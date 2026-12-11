@@ -1018,6 +1018,58 @@ export const PROJECTS_DATA: Record<string, ProjectDetail> = {
       },
     ],
   },
+  'impressive-tattoo-studioz': {
+    slug: 'impressive-tattoo-studioz',
+    num: '08',
+    caseTag: 'CASE 08 // FREELANCE CLIENT PROJECT',
+    category: 'Customer Management Software',
+    regionOrScopeTag: 'Studio Operations & CRM',
+    status: 'LIVE IN PRODUCTION',
+    title: 'Impressive Tattoo Studioz — Customer Management Software',
+    tagline:
+      'Full-stack customer management and studio operations software built for Impressive Tattoo Studioz to manage client records, bookings, and daily studio workflows.',
+    summary:
+      'Freelance production web application delivering secure authentication, centralized customer profiles, and streamlined studio management.',
+    metadata: [
+      { label: 'ROLE', value: 'Full Stack Developer (Freelance)' },
+      { label: 'PLATFORM', value: 'Web Application (Next.js + Vercel)' },
+      { label: 'LIVE URL', value: 'https://impressive-studioz.vercel.app/login' },
+    ],
+    stats: [
+      { label: 'CLIENT RECORDS', value: 'Centralized', sub: 'Unified customer profiles & history' },
+      { label: 'AUTHENTICATION', value: 'Protected', sub: 'Secure studio login portal' },
+      { label: 'DEPLOYMENT', value: 'Vercel', sub: 'Fast global edge delivery' },
+    ],
+    friction: {
+      kicker: 'THE CHALLENGE',
+      title: 'Fragmented Customer Records',
+      desc: 'Client details, consultation notes, and session history were scattered across manual logs.',
+    },
+    solution: {
+      kicker: 'ARCHITECTURE',
+      title: 'Dedicated Studio CRM Portal',
+      desc: 'Built a clean, responsive customer management interface with authenticated login and structured client workflows.',
+    },
+    architecturalImplementations: [
+      {
+        title: 'Centralized Customer Profiles',
+        desc: 'Unified client records, session history, and consultation tracking in one portal.',
+      },
+    ],
+    techStackDetailed: [
+      { label: 'Frontend', value: 'Next.js, React, TypeScript, Tailwind CSS' },
+      { label: 'Hosting', value: 'Vercel' },
+    ],
+    highlightBox: {
+      kicker: 'LIVE PORTAL',
+      metric: 'Production',
+      desc: 'impressive-studioz.vercel.app/login — Customer management & studio ops.',
+    },
+    tags: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS', 'Vercel'],
+    bannerHeader: 'IMPRESSIVE TATTOO STUDIOZ',
+    bannerSub: 'Customer Management Software',
+    bannerType: 'digipod',
+  },
 };
 
 export const PROJECT_SLUGS = [
@@ -1028,4 +1080,5 @@ export const PROJECT_SLUGS = [
   'shell-oman',
   'edubotix',
   'atmed',
+  'impressive-tattoo-studioz',
 ];

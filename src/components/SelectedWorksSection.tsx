@@ -279,6 +279,21 @@ const SLIDES = [
       </div>
     ),
   },
+  {
+    num: '08',
+    slug: 'impressive-tattoo-studioz',
+    themeClass: 's8',
+    kicker: 'CASE 08 · FREELANCE CRM & STUDIO OPS',
+    title: 'Impressive Tattoo Studioz — Customer Management Software',
+    desc: 'Custom full-stack customer management and studio operations platform built for Impressive Tattoo Studioz to streamline client records, appointment workflows, and artist scheduling.',
+    features: [
+      { bold: 'Client CRM', text: 'Centralized customer profiles, session history, and consultation tracking.' },
+      { bold: 'Role-Based Access', text: 'Authenticated studio portal for admins and artists.' },
+      { bold: 'Fast Web App', text: 'Responsive Next.js interface deployed on Vercel.' },
+    ],
+    tags: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS', 'Vercel'],
+    mockup: null,
+  },
 ];
 
 export default function SelectedWorksSection() {
@@ -433,7 +448,7 @@ export default function SelectedWorksSection() {
         <div className="mb-12">
           <div className="kicker !mb-4">
             <span className="mono text-verm font-semibold">02 // Selected Cases</span>
-            <span className="mono text-graphite">07 Production Systems</span>
+            <span className="mono text-graphite">08 Production Systems</span>
           </div>
 
           <div className="flex flex-wrap items-end justify-between gap-4">
@@ -441,7 +456,7 @@ export default function SelectedWorksSection() {
               Systems engineered for precision, speed &amp; human scale.
             </h2>
             <span className="mono text-graphite text-sm">
-              <b className="text-ink text-lg font-semibold">07</b> Case Studies
+              <b className="text-ink text-lg font-semibold">08</b> Case Studies
             </span>
           </div>
         </div>
