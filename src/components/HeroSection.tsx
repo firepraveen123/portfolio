@@ -207,7 +207,7 @@ export default function HeroSection() {
 
           {/* Right Column: Unique Interactive Developer ID Console & Portrait */}
           <div className="lg:col-span-5 xl:col-span-6 flex justify-center lg:justify-end rv in">
-            <div className="relative w-full max-w-[400px] sm:max-w-[440px] lg:max-w-[480px] group">
+            <div className="relative w-full max-w-[440px] sm:max-w-[500px] lg:max-w-[560px] group">
               {/* Unique Developer Hardware Console Frame */}
               <div className="relative rounded-[2.2rem] sm:rounded-[2.5rem] bg-transparent overflow-hidden transition-all duration-300">
                 {/* Photo Viewport: Full Width & Height with Zero Cropping */}
@@ -217,7 +217,7 @@ export default function HeroSection() {
                     alt="Praveen Kumar Selvan — Front-End Developer"
                     fetchPriority="high"
                     decoding="async"
-                    className="w-full max-h-[340px] sm:max-h-[380px] block object-cover object-top transition-transform duration-700 ease-out group-hover:scale-105"
+                    className="w-full max-h-[400px] sm:max-h-[460px] block object-cover object-top transition-transform duration-700 ease-out group-hover:scale-105"
                   />
 
                   {/* Corner Target Registration Markers */}
