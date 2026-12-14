@@ -210,14 +210,14 @@ export default function HeroSection() {
             <div className="relative w-full max-w-[400px] sm:max-w-[440px] lg:max-w-[480px] group">
               {/* Unique Developer Hardware Console Frame */}
               <div className="relative rounded-[2.2rem] sm:rounded-[2.5rem] bg-transparent overflow-hidden transition-all duration-300">
-                {/* Photo Viewport: Focused on Praveen's Face with Zero Obstruction */}
-                <div className="relative w-full aspect-[4/3.5] overflow-hidden bg-black">
+                {/* Photo Viewport: Full Width & Height with Zero Cropping */}
+                <div className="relative w-full overflow-hidden rounded-2xl bg-black">
                   <img
                     src="/images/praveen-hero.jpg"
                     alt="Praveen Kumar Selvan — Front-End Developer"
                     fetchPriority="high"
                     decoding="async"
-                    className="w-full h-full object-cover object-center transition-transform duration-700 ease-out group-hover:scale-105"
+                    className="w-full h-auto block object-cover transition-transform duration-700 ease-out group-hover:scale-105"
                   />
 
                   {/* Corner Target Registration Markers */}
