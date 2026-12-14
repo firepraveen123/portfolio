@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from 'next';
-import { Inter, Fraunces, JetBrains_Mono } from 'next/font/google';
+import { Inter, Plus_Jakarta_Sans, JetBrains_Mono } from 'next/font/google';
 import WhatsAppChatBot from '@/components/WhatsAppChatBot';
 import SmoothScroll from '@/components/SmoothScroll';
 import './globals.css';
@@ -10,7 +10,7 @@ const inter = Inter({
   display: 'swap',
 });
 
-const fraunces = Fraunces({
+const fraunces = Plus_Jakarta_Sans({
   subsets: ['latin'],
   variable: '--font-fraunces',
   display: 'swap',
