@@ -129,7 +129,7 @@ export default function HeroSection() {
               </span>
             </div>
 
-            <h1 className="fd font-medium leading-[1.15] tracking-[-0.03em] text-ink">
+            <h1 className="fd font-medium leading-[1.05] tracking-[-0.03em] text-ink">
               <span className="block text-[clamp(1.6rem,3.2vw,3.25rem)]">
                 Hey, I’m Praveen Kumar Selvan.
               </span>
