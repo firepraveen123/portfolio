@@ -217,7 +217,7 @@ export default function HeroSection() {
                     alt="Praveen Kumar Selvan — Front-End Developer"
                     fetchPriority="high"
                     decoding="async"
-                    className="w-full h-auto block object-cover transition-transform duration-700 ease-out group-hover:scale-105"
+                    className="w-full max-h-[340px] sm:max-h-[380px] block object-cover object-top transition-transform duration-700 ease-out group-hover:scale-105"
                   />
 
                   {/* Corner Target Registration Markers */}
