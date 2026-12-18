@@ -205,18 +205,9 @@ export default function MarketingSitesSection() {
                         </div>
                       )}
 
-                      <p className="fd text-3xl leading-snug mb-5 max-w-md">
+                      <p className="fd text-3xl leading-snug mb-2 max-w-md">
                         {site.tagline}
                       </p>
-
-                      {site.hasDualBtn ? (
-                        <div className="flex gap-3">
-                          <span className="btn btn-solid">Request a demo</span>
-                          <span className="btn btn-ghost">Sign up for free</span>
-                        </div>
-                      ) : (
-                        <span className={`btn ${site.btnClass}`}>{site.btnText}</span>
-                      )}
                     </div>
                   </div>
 
