@@ -692,20 +692,20 @@ export default function TechStackSection() {
       <div className="wrap">
         <div className="rounded-3xl border border-line bg-cream text-ink overflow-hidden shadow-sm rv in">
           {/* Console Header Bar */}
-          <div className="flex items-center justify-between px-4 sm:px-6 py-3.5 border-b border-white/10 bg-white/[0.02]">
+          <div className="flex items-center justify-between px-4 sm:px-6 py-3.5 border-b border-line bg-paper/70">
             <div className="flex items-center gap-3">
               <div className="flex items-center gap-1.5">
                 <span className="w-3 h-3 rounded-full bg-verm/90 border border-verm/40" />
                 <span className="w-3 h-3 rounded-full bg-amber-400/90 border border-amber-400/40" />
                 <span className="w-3 h-3 rounded-full bg-ok/90 border border-ok/40" />
               </div>
-              <div className="h-4 w-px bg-white/15 hidden sm:block" />
+              <div className="h-4 w-px bg-paper hidden sm:block" />
               <div className="flex items-center gap-2">
                 <Terminal className="w-3.5 h-3.5 text-verm" />
-                <span className="mono text-xs text-[#f4efe6]/85 font-medium tracking-wide">
+                <span className="mono text-xs text-graphite font-medium tracking-wide">
                   ~/praveen/toolkit/subsystem-matrix
                 </span>
-                <span className="hidden md:inline-block px-1.5 py-0.5 rounded text-[10px] mono bg-white/10 text-[#f4efe6]/60 border border-white/10">
+                <span className="hidden md:inline-block px-1.5 py-0.5 rounded text-[10px] mono bg-sand/60 text-graphite border border-line">
                   v4.2-STABLE
                 </span>
               </div>
@@ -716,7 +716,7 @@ export default function TechStackSection() {
                 <span className="w-1.5 h-1.5 rounded-full bg-ok animate-pulse" />
                 ALL ENGINES LIVE
               </span>
-              <span className="mono text-[11px] text-[#f4efe6]/50">
+              <span className="mono text-[11px] text-graphite">
                 NODE 01-12
               </span>
             </div>
@@ -724,7 +724,7 @@ export default function TechStackSection() {
 
           <div className="p-4 sm:p-7 md:p-9">
             {/* Subsystem Switcher Bar */}
-            <div className="flex flex-col sm:flex-row items-stretch gap-2.5 p-1.5 rounded-xl bg-white/[0.04] border border-white/10 mb-8" role="tablist" aria-label="Tech Stack Categories">
+            <div className="flex flex-col sm:flex-row items-stretch gap-2.5 p-1.5 rounded-xl bg-paper/70 border border-line mb-8" role="tablist" aria-label="Tech Stack Categories">
               {TABS.map((tab) => {
                 const isOn = selectedTab === tab.id;
                 return (
@@ -736,14 +736,14 @@ export default function TechStackSection() {
                     onClick={() => setSelectedTab(tab.id)}
                     className={`flex-1 flex items-center justify-between sm:justify-center gap-2.5 px-4 py-3 rounded-lg text-xs mono uppercase tracking-wider transition-all duration-200 cursor-pointer focus-visible:ring-2 focus-visible:ring-verm focus-visible:outline-none ${
                       isOn
-                        ? 'bg-white/15 text-[#f4efe6] font-semibold border border-white/25 shadow-md shadow-black/30'
-                        : 'text-[#f4efe6]/55 hover:text-[#f4efe6]/90 hover:bg-white/[0.06] border border-transparent'
+                        ? 'bg-paper text-ink font-semibold border border-verm/50 shadow-md shadow-black/30'
+                        : 'text-graphite hover:text-graphite hover:bg-paper/70 border border-transparent'
                     }`}
                   >
                     <div className="flex items-center gap-2">
                       <span
                         className={`w-1.5 h-1.5 rounded-full ${
-                          isOn ? 'bg-verm animate-pulse' : 'bg-white/30'
+                          isOn ? 'bg-verm animate-pulse' : 'bg-graphite/40'
                         }`}
                       />
                       <span className="font-semibold">{tab.label}</span>
@@ -752,7 +752,7 @@ export default function TechStackSection() {
                       className={`text-[10px] px-2 py-0.5 rounded ${
                         isOn
                           ? 'bg-verm/20 text-verm border border-verm/30 font-bold'
-                          : 'bg-white/5 text-[#f4efe6]/40'
+                          : 'bg-sand/40 text-graphite'
                       }`}
                     >
                       {tab.count}
@@ -774,7 +774,7 @@ export default function TechStackSection() {
                     <div
                       key={item.title}
                       style={{ '--k': index } as React.CSSProperties}
-                      className="group relative p-5 sm:p-6 rounded-xl border border-white/10 bg-white/[0.03] hover:bg-white/[0.06] hover:border-white/25 transition-all duration-300 flex flex-col justify-between overflow-hidden shadow-sm"
+                      className="group relative p-5 sm:p-6 rounded-xl border border-line bg-paper/70 hover:bg-paper/70 hover:border-verm/50 transition-all duration-300 flex flex-col justify-between overflow-hidden shadow-sm"
                     >
                       {/* Ambient background glow */}
                       <div
@@ -785,7 +785,7 @@ export default function TechStackSection() {
                       <div>
                         {/* Top Node & Tag Header */}
                         <div className="flex items-center justify-between gap-2 mb-4">
-                          <span className="px-2 py-0.5 rounded text-[10px] mono font-bold bg-white/5 text-[#f4efe6]/60 border border-white/10">
+                          <span className="px-2 py-0.5 rounded text-[10px] mono font-bold bg-sand/40 text-graphite border border-line">
                             {item.node}
                           </span>
                           <span
@@ -806,21 +806,21 @@ export default function TechStackSection() {
 
                         {/* Title and Icon */}
                         <div className="flex items-start gap-3.5 mb-3">
-                          <div className="w-9 h-9 rounded-lg bg-white/5 border border-white/10 flex items-center justify-center shrink-0 group-hover:border-white/30 transition-colors">
+                          <div className="w-9 h-9 rounded-lg bg-sand/40 border border-line flex items-center justify-center shrink-0 group-hover:border-white/30 transition-colors">
                             {item.icon}
                           </div>
                           <div>
-                            <h3 className="font-semibold text-base sm:text-lg text-[#f4efe6] tracking-tight group-hover:text-verm transition-colors">
+                            <h3 className="font-semibold text-base sm:text-lg text-ink tracking-tight group-hover:text-verm transition-colors">
                               {item.title}
                             </h3>
-                            <p className="text-xs text-[#f4efe6]/60 font-medium">
+                            <p className="text-xs text-graphite font-medium">
                               {item.role}
                             </p>
                           </div>
                         </div>
 
                         {/* Description */}
-                        <p className="text-xs sm:text-[13px] text-[#f4efe6]/75 leading-relaxed mb-4">
+                        <p className="text-xs sm:text-[13px] text-graphite leading-relaxed mb-4">
                           {item.desc}
                         </p>
 
@@ -829,7 +829,7 @@ export default function TechStackSection() {
                           {item.chips.map((chip) => (
                             <span
                               key={chip}
-                              className="px-2 py-0.5 rounded text-[10px] mono bg-white/[0.04] text-[#f4efe6]/70 border border-white/[0.08] group-hover:border-white/20 group-hover:text-[#f4efe6]/90 transition-colors"
+                              className="px-2 py-0.5 rounded text-[10px] mono bg-paper/70 text-graphite border border-white/[0.08] group-hover:border-line group-hover:text-graphite transition-colors"
                             >
                               {chip}
                             </span>
@@ -838,8 +838,8 @@ export default function TechStackSection() {
                       </div>
 
                       {/* Footer Rail */}
-                      <div className="pt-3 border-t border-white/10 flex items-center justify-between text-[11px] mono">
-                        <span className="flex items-center gap-1.5 text-[#f4efe6]/60">
+                      <div className="pt-3 border-t border-line flex items-center justify-between text-[11px] mono">
+                        <span className="flex items-center gap-1.5 text-graphite">
                           <CheckCircle2 className="w-3.5 h-3.5 text-ok" />
                           <span>{item.verified}</span>
                         </span>
@@ -860,15 +860,15 @@ export default function TechStackSection() {
             })}
 
             {/* Bottom Console Command Bar */}
-            <div className="mt-8 pt-5 border-t border-white/10 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 text-xs mono">
-              <div className="flex items-center gap-2 text-[#f4efe6]/80">
+            <div className="mt-8 pt-5 border-t border-line flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 text-xs mono">
+              <div className="flex items-center gap-2 text-graphite">
                 <span className="text-verm font-bold">$</span>
-                <span className="text-[#f4efe6]/90">praveen --audit --architecture --strict</span>
+                <span className="text-graphite">praveen --audit --architecture --strict</span>
                 <span className="w-2 h-4 bg-verm inline-block animate-pulse" />
               </div>
-              <div className="flex items-center gap-2 px-3 py-1.5 rounded-lg bg-white/5 border border-white/10 text-[11px]">
+              <div className="flex items-center gap-2 px-3 py-1.5 rounded-lg bg-sand/40 border border-line text-[11px]">
                 <span className="w-2 h-2 rounded-full bg-ok" />
-                <span className="text-[#f4efe6]/70 font-medium">AUDIT:</span>
+                <span className="text-graphite font-medium">AUDIT:</span>
                 <span className="text-ok font-bold">12/12 ENGINES COMPLIANT (0 WARNINGS)</span>
               </div>
             </div>
