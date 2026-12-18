@@ -78,6 +78,23 @@ const SITES = [
     pills: ['Next.js', 'Bilingual', 'Forms & Uploads'],
     link: 'https://nashaty.com/',
   },
+  {
+    num: '05',
+    name: 'TravelsWorld',
+    domain: 'TRAVELSWORLD.COM',
+    kicker: 'SITE 05 · TRAVEL & HOLIDAYS · GLOBAL',
+    heroChips: ['FLIGHTS & PACKAGES', 'CUSTOM TOURS', 'SEO'],
+    heroTitle: 'Explore the World',
+    heroCta: 'BOOK YOUR TRIP',
+    desc: 'High-converting travel and holiday booking website built for TravelsWorld to showcase curated tour packages, destinations, and instant trip inquiries.',
+    bullets: [
+      'Destination & package discovery pages optimised for organic travel search',
+      'Fast, mobile-first itinerary previews and lead-capture inquiry flows',
+      'Structured metadata, responsive imagery, and clean Core Web Vitals',
+    ],
+    pills: ['Next.js', 'React', 'Travel SEO'],
+    link: 'https://www.travelsworld.com/',
+  },
 ];
 
 export default function MarketingSitesSection() {
@@ -119,7 +136,7 @@ export default function MarketingSitesSection() {
       <div className="wrap">
         <div className="kicker">
           <span className="mono text-verm font-semibold">02B // Marketing Websites</span>
-          <span className="mono text-graphite">4 live production sites</span>
+          <span className="mono text-graphite">5 live production sites</span>
         </div>
 
         <div className="grid lg:grid-cols-12 gap-8 mb-12">
@@ -127,7 +144,7 @@ export default function MarketingSitesSection() {
             Marketing sites built to rank, convert &amp; scale.
           </h2>
           <p className="lg:col-span-4 text-graphite self-end rv in">
-            Beyond product dashboards, I build fast, SEO-ready marketing websites for SaaS, mobility and consumer platforms. Four of them are live today.
+            Beyond product dashboards, I build fast, SEO-ready marketing websites for SaaS, mobility and consumer platforms. Five of them are live today.
           </p>
         </div>
 
