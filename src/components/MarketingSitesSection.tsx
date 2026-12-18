@@ -82,10 +82,9 @@ const SITES = [
     num: '05',
     name: 'TravelsWorld',
     domain: 'TRAVELSWORLD.COM',
-    kicker: 'SITE 05 · CORPORATE MOBILITY · ENTERPRISE',
-    heroChips: ['EMPLOYEE COMMUTE', 'EXECUTIVE TRAVEL', 'FLEET OPS'],
-    heroTitle: 'Seamless Workforce Mobility',
-    heroCta: 'EXPLORE SOLUTIONS',
+    meta: 'SITE 05 · CORPORATE MOBILITY · ENTERPRISE',
+    tags: ['EMPLOYEE COMMUTE', 'EXECUTIVE TRAVEL', 'FLEET OPS'],
+    tagline: 'Seamless Workforce Mobility',
     desc: 'Corporate transportation solutions platform built for TravelsWorld, making employee commutes and executive travel seamless, safe, and efficient across GCCs, IT, BFSI, BPOs, Manufacturing, Healthcare, and Hospitality.',
     bullets: [
       'Planned routes, professional drivers, and technology-enabled fleet management',
