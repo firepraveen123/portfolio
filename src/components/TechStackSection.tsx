@@ -688,9 +688,9 @@ export default function TechStackSection() {
         </div>
       </div>
 
-      {/* Redesigned Architecture Terminal Box */}
+      {/* Clean Editorial Subsystem Matrix */}
       <div className="wrap">
-        <div className="rounded-2xl border border-white/10 bg-[#12110e] text-[#f4efe6] overflow-hidden shadow-2xl rv in">
+        <div className="rounded-3xl border border-line bg-cream text-ink overflow-hidden shadow-sm rv in">
           {/* Console Header Bar */}
           <div className="flex items-center justify-between px-4 sm:px-6 py-3.5 border-b border-white/10 bg-white/[0.02]">
             <div className="flex items-center gap-3">
