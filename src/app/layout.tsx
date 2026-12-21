@@ -68,14 +68,28 @@ export const metadata: Metadata = {
     siteName: 'Praveen Kumar Selvan',
     locale: 'en_IN',
     type: 'website',
-    images: ['/images/praveen-hero.jpg?v=2'],
+    images: [
+      {
+        url: 'https://praveenkumarselvan.vercel.app/images/praveen-hero.jpg?v=3',
+        width: 736,
+        height: 412,
+        alt: 'Praveen Kumar Selvan — Front-End Developer',
+      },
+    ],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Praveen Kumar Selvan | Front-End Developer in Bangalore, Dharmapuri & Tamil Nadu',
     description:
       'Front-End Developer specialising in React.js, Next.js, TypeScript and modern web application development in Bangalore and Dharmapuri, Tamil Nadu.',
-    images: ['/images/praveen-hero.jpg?v=2'],
+    images: [
+      {
+        url: 'https://praveenkumarselvan.vercel.app/images/praveen-hero.jpg?v=3',
+        width: 736,
+        height: 412,
+        alt: 'Praveen Kumar Selvan — Front-End Developer',
+      },
+    ],
   },
   robots: {
     index: true,
