@@ -193,7 +193,7 @@ export default function WhatsAppChatBot() {
             <div className="flex items-center gap-3">
               <div className="relative w-10 h-10 rounded-full overflow-hidden border-2 border-white/20 shadow-sm bg-stone-800 shrink-0">
                 <img
-                  src="/images/praveen_kumar_centered.jpg"
+                  src="/images/praveen-hero.jpg"
                   alt="Praveen Kumar S"
                   className="w-full h-full object-cover"
                   onError={(e) => {

@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from 'next';
-import { Inter, Fraunces, JetBrains_Mono } from 'next/font/google';
+import { Inter, Plus_Jakarta_Sans, JetBrains_Mono } from 'next/font/google';
 import WhatsAppChatBot from '@/components/WhatsAppChatBot';
 import SmoothScroll from '@/components/SmoothScroll';
 import './globals.css';
@@ -10,7 +10,7 @@ const inter = Inter({
   display: 'swap',
 });
 
-const fraunces = Fraunces({
+const fraunces = Plus_Jakarta_Sans({
   subsets: ['latin'],
   variable: '--font-fraunces',
   display: 'swap',
@@ -40,6 +40,7 @@ export const metadata: Metadata = {
     template: '%s | Praveen Kumar Selvan',
   },
   
+  
   description:
     "Explore Praveen Kumar Selvan's portfolio. Front-End Developer with 4+ years of experience in React.js, Next.js, TypeScript, and modern web application development. View projects, technical skills and professional experience.",
   keywords: [
@@ -67,14 +68,28 @@ export const metadata: Metadata = {
     siteName: 'Praveen Kumar Selvan',
     locale: 'en_IN',
     type: 'website',
-    images: ['/images/praveen-hero.jpg?v=2'],
+    images: [
+      {
+        url: 'https://praveenkumarselvan.vercel.app/images/praveen-hero.jpg?v=3',
+        width: 736,
+        height: 412,
+        alt: 'Praveen Kumar Selvan — Front-End Developer',
+      },
+    ],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Praveen Kumar Selvan | Front-End Developer in Bangalore, Dharmapuri & Tamil Nadu',
     description:
       'Front-End Developer specialising in React.js, Next.js, TypeScript and modern web application development in Bangalore and Dharmapuri, Tamil Nadu.',
-    images: ['/images/praveen-hero.jpg?v=2'],
+    images: [
+      {
+        url: 'https://praveenkumarselvan.vercel.app/images/praveen-hero.jpg?v=3',
+        width: 736,
+        height: 412,
+        alt: 'Praveen Kumar Selvan — Front-End Developer',
+      },
+    ],
   },
   robots: {
     index: true,

@@ -129,7 +129,7 @@ export default function HeroSection() {
               </span>
             </div>
 
-            <h1 className="fd font-medium leading-[1.15] tracking-[-0.03em] text-ink">
+            <h1 className="fd font-medium leading-[1.05] tracking-[-0.03em] text-ink">
               <span className="block text-[clamp(1.6rem,3.2vw,3.25rem)]">
                 Hey, I’m Praveen Kumar Selvan.
               </span>
@@ -207,17 +207,17 @@ export default function HeroSection() {
 
           {/* Right Column: Unique Interactive Developer ID Console & Portrait */}
           <div className="lg:col-span-5 xl:col-span-6 flex justify-center lg:justify-end rv in">
-            <div className="relative w-full max-w-[400px] sm:max-w-[440px] lg:max-w-[480px] group">
+            <div className="relative w-full max-w-[440px] sm:max-w-[500px] lg:max-w-[560px] group">
               {/* Unique Developer Hardware Console Frame */}
               <div className="relative rounded-[2.2rem] sm:rounded-[2.5rem] bg-transparent overflow-hidden transition-all duration-300">
-                {/* Photo Viewport: Focused on Praveen's Face with Zero Obstruction */}
-                <div className="relative w-full aspect-[4/3.5] overflow-hidden bg-black">
+                {/* Photo Viewport: Full Width & Height with Zero Cropping */}
+                <div className="relative w-full overflow-hidden rounded-2xl bg-black">
                   <img
                     src="/images/praveen-hero.jpg"
                     alt="Praveen Kumar Selvan — Front-End Developer"
                     fetchPriority="high"
                     decoding="async"
-                    className="w-full h-full object-cover object-center transition-transform duration-700 ease-out group-hover:scale-105"
+                    className="w-full max-h-[400px] sm:max-h-[460px] block object-cover object-top transition-transform duration-700 ease-out group-hover:scale-105"
                   />
 
                   {/* Corner Target Registration Markers */}

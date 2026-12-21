@@ -219,7 +219,7 @@ body {
 }
 
 .fd {
-  font-family: var(--font-fraunces), 'Fraunces', serif;
+  font-family: var(--font-fraunces), 'Degular Display', 'Plus Jakarta Sans', 'Inter', sans-serif;
 }
 
 .mono {
